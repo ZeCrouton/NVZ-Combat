@@ -108,5 +108,27 @@
       "CANAL+ Sport 360"
     ],
     "last_seen_at": null
+  },
+  {
+    "id": "auto-ares-48-oconnor-vs-diakite",
+    "sport": "mma",
+    "organization": "Ares FC",
+    "event_name": "ARES 48 - O'Connor vs. Diakite",
+    "event_date": "2027-02-05",
+    "start_time_paris": null,
+    "location": "Adidas Arenas, Paris",
+    "fighter_a": "Josh O'Connor",
+    "fighter_b": "Modibo Diakite",
+    "weight_class": null,
+    "title": null,
+    "card_position": "main",
+    "french_involved": false,
+    "hype_score": 80,
+    "hype_reason": "Combat principal d'un événement Ares FC.",
+    "tier": "star",
+    "broadcasters": [
+      "CANAL+ Sport 360"
+    ],
+    "last_seen_at": null
   }
 ]
