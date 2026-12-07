@@ -619,7 +619,18 @@ function mergeRes(lists) {
     ["method", "round", "time", "title"].forEach(function (f) { if (!o[f] && r[f]) o[f] = r[f]; });
     if (o.src.indexOf(r.src) < 0) o.src += " · " + r.src;
   });
-  return out;
+  return dropReplaced(out);
+}
+/* Adversaire remplacé à la dernière minute : on retire l'ancienne affiche (sans vainqueur)
+   quand ESPN ou next-fight donnent un résultat pour l'un des deux le même jour (à 1 jour près). */
+function dropReplaced(list) {
+  var done = list.filter(function (r) { return r.w && /ESPN|next-fight/.test(r.src); });
+  return list.filter(function (r) {
+    return r.w || !done.some(function (d) {
+      return d !== r && Math.abs(dateOf(d.date) - dateOf(r.date)) <= 90000000 &&
+        [ln(d.a), ln(d.b)].filter(function (n) { return n === ln(r.a) || n === ln(r.b); }).length === 1;
+    });
+  });
 }
 function loadResults() {
   if (S.rl) return; S.rl = 1; S.rs = "loading"; $("#btnRefresh").classList.add("spin");
