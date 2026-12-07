@@ -632,11 +632,13 @@ function dropReplaced(list) {
     });
   });
 }
+/* Combat principal : les deux noms figurent dans le titre de la soirée ; il passe en tête de sa date. */
+function isMain(r) { var e = plain(r.event || ""); return e.indexOf(ln(r.a)) >= 0 && e.indexOf(ln(r.b)) >= 0 ? 1 : 0; }
 function loadResults() {
   if (S.rl) return; S.rl = 1; S.rs = "loading"; $("#btnRefresh").classList.add("spin");
   Promise.all([dbRes(), espnRes(), tsdbRes(), autoRes()]).then(function (l) {
     var r = mergeRes(l); S.rOff = !r.length;
-    r.sort(function (x, y) { return x.date < y.date ? 1 : x.date > y.date ? -1 : 0; });
+    r.sort(function (x, y) { return x.date < y.date ? 1 : x.date > y.date ? -1 : isMain(y) - isMain(x); });
     S.results = r; S.rs = "ok";
   }).then(function () { $("#btnRefresh").classList.remove("spin"); if (S.view === "res" || S.searching) render(); });
 }
