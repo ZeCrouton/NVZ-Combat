@@ -1,27 +1,5 @@
 [
   {
-    "id": "auto-ares-46-tbd-vs-tbd",
-    "sport": "mma",
-    "organization": "Ares FC",
-    "event_name": "Ares 46 - Nicolas vs Bakhouche",
-    "event_date": "2026-12-11",
-    "start_time_paris": "21:30",
-    "location": "Adidas Arena, Paris",
-    "fighter_a": "Alexis Nicolas",
-    "fighter_b": "Bilal Bakhouche-Chareuf",
-    "weight_class": null,
-    "title": null,
-    "card_position": "main",
-    "french_involved": false,
-    "hype_score": 80,
-    "hype_reason": "Combat principal d'un événement Ares FC.",
-    "tier": "star",
-    "broadcasters": [
-      "CANAL+ Sport 360"
-    ],
-    "last_seen_at": null
-  },
-  {
     "id": "auto-pfl-africa-4-2026-finals",
     "sport": "mma",
     "organization": "PFL",
