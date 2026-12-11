@@ -1,6 +1,48 @@
 [
   {
     "sport": "mma",
+    "org": "PFL",
+    "event": "PFL MENA 12: 2026 Finals",
+    "date": "2026-12-11",
+    "a": "Talal AlQallaf",
+    "b": "Moaz Altadmori",
+    "w": "a",
+    "method": "Submission",
+    "round": "1",
+    "time": null,
+    "title": null,
+    "src": "next-fight"
+  },
+  {
+    "sport": "mma",
+    "org": "PFL",
+    "event": "PFL MENA 12: 2026 Finals",
+    "date": "2026-12-11",
+    "a": "Hamad Marhoon",
+    "b": "Ayoub Grimes",
+    "w": "a",
+    "method": "Submission",
+    "round": "2",
+    "time": null,
+    "title": null,
+    "src": "next-fight"
+  },
+  {
+    "sport": "mma",
+    "org": "PFL",
+    "event": "PFL MENA 12: 2026 Finals",
+    "date": "2026-12-11",
+    "a": "Zamzam Al Hammadi",
+    "b": "Lilia Osmani",
+    "w": "a",
+    "method": "Decision (Unanimous)",
+    "round": "3",
+    "time": null,
+    "title": null,
+    "src": "next-fight"
+  },
+  {
+    "sport": "mma",
     "org": "Ares FC",
     "event": "Ares 45 - Zebo vs. Baki 2",
     "date": "2026-11-20",
