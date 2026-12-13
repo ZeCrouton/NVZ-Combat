@@ -1,5 +1,397 @@
 [
   {
+    "t": "UFC Fight Night: Rodriguez vs Garcia - MMA - Date, heure, Billetterie, Combats, regarder en direct",
+    "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLVkyNy0yVjAxM3FRYkp5cjNMNHdTUnBRSFh0OGs4WkpQZ2VnM2s5VjFKUUo0WXlnVVdqX0VhalAzRlBSdEliY1pyenVvNXZjNGJIckRoZnRncjF1M1BCTV9DNDhVMV9DX1JvRjV4aDM1MmxUMjQ3MHF2Z1NDVmtwS2lCMUpQR0tpMl9qODV3?oc=5",
+    "d": 1797191732000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Nick Klein - Palmares Combattant - Wiki - MMA",
+    "l": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByZnUxM3ZYTGxSVkRBZzlLdjVuMnZ3Mi1iSERmTXZNRFZ6aUFkOFFaU2IyNjhEd0psU0RMc3c2ZlNNdkRtS0FsOEhfNnpKS09UajNRdFpQNVV5RlpwUjVVRnFn?oc=5",
+    "d": 1797191669000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Azamat Bekoev - Palmares Combattant - Wiki - MMA",
+    "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YSVZ3bzF5dURVYm9qOVFLXzlndm9uUXM1Mld3d21CcjdVTFByVkFvdHhYV0szNmQzRTV0Y0oyeTRBaU1HMHJubVNBeG1od0VlemlwcDVnN3lnSDRpRC1reWpHMUZhUQ?oc=5",
+    "d": 1797191669000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Damian Piwowarczyk - Palmares Combattant - Wiki - MMA",
+    "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tQU5Ob3dpZmY2eGpOVEZQZ2FMcDR6UWo4OUZvSlBnR3BCdV9fVDYzY2hQNEhaUUpDQ2VQdUhLMnB3VUxuZG5aUGhDX0cxb2JuWkNaZ216eEtMMWxLX09WcTdjUElKeHJFM2d0Xw?oc=5",
+    "d": 1797191669000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Billy Quarantillo - Palmares Combattant - Wiki - MMA",
+    "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uR2ZlazZINUV5UUlSSFB3YUcwY0hyQnlMRU1KXzhtRTVhTGNheHliUlE4ZEpnY0FQM0g2Y0o5ZzVycGVQdThUNTJiUGlvYko1X3VPVnBGbzFuNDN0aXVSMVE0OFg1ZFVac2Vz?oc=5",
+    "d": 1797191669000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Piero Guaylupo - Palmares Combattant - Wiki - MMA",
+    "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nYndobWd4Q1VINl9qcHR3eldWZFZ6UzA0ZHBQdk9VMlNqaDNfVlQwdjJhaHRrczVVNGtrTnBYY2lneGgzWEU3eV9veUw2LVRORzRDV0tMcUdqRUZTMnk5TTFucWNnZDA?oc=5",
+    "d": 1797191667000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Ezra Elliott - Palmares Combattant - Wiki - MMA",
+    "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lVFJyUEFKVXBydkpZaGNpc0NYa0xEbUNRZjNzQklKQmMwV1U3SlhWTEFmWmdfNndFQzBFOXJlRFlMUVN0UFFPNW9LSVQ1NkZuVDlOdi12czJyVEMxMlMxam1LQzg?oc=5",
+    "d": 1797191666000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Steven Asplund - Palmares Combattant - Wiki - MMA",
+    "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BVEYzbXh0cHBJRERuNWxBRllzS0NqalhmNm44Z0NLT25LWGhYa29TeUZCVndoTDFpVEFCS0tvUm9Gd0dwTE0ybHl0MXBSRzhNa3VRSlpYZmtTY0VZQ2RsWWpiU1p0WGs?oc=5",
+    "d": 1797191666000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Gilbert Urbina - Palmares Combattant - Wiki - MMA",
+    "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MclFZY2EwTldVdm85LV9GNi1NN3R5bUQ0RFZpZW5aSlpGUC1Na29ROWJmckFaRkpUS0xmRWc2MV9PUzBJUlVhdUl5bVpmak1CUGxqa3YwbHRJcWFYTHBMTVNMSlpJQVU?oc=5",
+    "d": 1797191665000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Yadier del Valle - Palmares Combattant - Wiki - MMA",
+    "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11cW4ydzFaZHlBeEwwQ2FpaW1vQ2FDMUlyVC1EMENsdlk3clVpMlo0b2thQVdJakZTRnV3ZmV5STRHaHZveElmTXA2WGY1Rm9xSm52djdfOWh3MFU5WjZEcEFldEtoNlFpbFE?oc=5",
+    "d": 1797191664000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Toshiomi Kazama - Palmares Combattant - Wiki - MMA",
+    "l": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BdnQ0RUNmVWFsc3lkVEdmaFZUQjA1VWlScnpMZHM5Q01fR215UXFDdmtfQVgxWXQwZ2s3dWhPYzh1cnYxSzU2TXdYcDBLa0hQNjd4ZkdEY1JmQy1wc2hKa2RFTXlKU2Ft?oc=5",
+    "d": 1797191664000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Alden Coria - Palmares Combattant - Wiki - MMA",
+    "l": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVRnBxeFNRTnBELUcyTkdmZTFVckVZX21XdDJlSWRfYnFCSERLTk5nWmNNbGJoTHhGT3g4dlAyZ2R3ckd0T2VuV252eW1tRERBZDhSZTc2ZEo5ekFEeWN2MzZ4Yw?oc=5",
+    "d": 1797191664000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Ty Miller - Palmares Combattant - Wiki - MMA",
+    "l": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EMFlBMlFZRXpoUTlTSm9EYlYtQ0dMaXRDVXM2M1VuSlpKQUQ0Yy1hdUdPQ2tWOTk2cndNdkZxOTBsX2hscVRuX2F6dC1DdTA3YWp1cHQwY1lfTXU4a29lOQ?oc=5",
+    "d": 1797191663000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Felipe Franco - Palmares Combattant - Wiki - MMA",
+    "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ySjRmaGJJcTJIZFRzVlhMcl9rOGRtR01nNllBUmpScmZPNldIMk9kaVlCVEVJZDNGb1JHZFpnQWRjVThpanJubUtzdU9fb2hsdWFWVDBOek5FdlBhV3RlQnladFl2Zw?oc=5",
+    "d": 1797191661000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Roberto Soldic - Palmares Combattant - Wiki - MMA",
+    "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44Y1FZZ0ZuLThRcDhMX24yUGdoRHNqSjFOd2dTZEgzSjN5NVhWb3BlZXhEbmZScGpTNTRMMXJzekpXU0tFZUphSDV3TkJtSVNZZE1La3F6UDNMb25nZ25aTHBNdXhRdkE?oc=5",
+    "d": 1797191586000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Diego Lopes dévoile son combat de rêve après sa victoire éclair sur Oliveira",
+    "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRlBRWWpVazZIdks4NEFxTmMwMTExbjFNVk9ndHBtU2haNi1Eald4b2RJV0tRUXgtS3o4dXVQN3Q1d2VMejhzRmpXVUlwLTJ0dHpPbVZ0cWpwckppMVE4ekFvRWx1NnFkbHV1ZWhEcFg3ZFVONnNkdVJRVVAzQ0VMalZUOXpqM0t0aGVrT0Vn?oc=5",
+    "d": 1797190540000,
+    "s": "La Sueur",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Combattants français à l’UFC : classements, derniers résultats et prochains combats",
+    "l": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSF92ZjJ2SmU5dUFQdk1YcUloaDZ6ZU1feEw5eU1VeHF2ZU1xNDlKNDRjTkFfVVJEUWR5Y0M2VjBfM0doMmJVel94eWpPVU4tMk9VdEx2LXFxeWZoX3RMYTExdFVhT1B3bTdJR2ZLMUxlV244ejNBcFhJbXQ1YlEtVm52d2RWc2htdmNoT1B5bFhXQkNhSUNWWnE0dnI0YmhCOFY2aWhWbE5DR0dZ?oc=5",
+    "d": 1797190508000,
+    "s": "Dicodusport",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Diego Lopes renonce à défendre la ceinture BMF en trois divisions : « 155, c'est ma limite »",
+    "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tX0pYMGJkVjN5SEMwUjVHZXczY0lCVEV5c0Q4VUk0NmloS18xa0R2NjBodWp6VV94TlgxRHlYaG9QbXI0OUNwYzBCUjBPa0k?oc=5",
+    "d": 1797190380000,
+    "s": "懂球帝",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "UFC relance Counterpunch : Joshua Van et Manel Kape en vedette le 17 janvier",
+    "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HZ2JuQWJaejVKcU9NS01GUUo2Z3JETnZLdG4wWGlpYmtDR2hPblVxTFMwcUF3Zk9lUGFHcV8xckl5S0NILXFJZ2VNWjg2ajg?oc=5",
+    "d": 1797188580000,
+    "s": "懂球帝",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Dana White : le Road to UFC abandonne le format tournoi pour une soirée unique à Nagoya",
+    "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DTHBmTjYxTnJhX0xZMVFjNXE1dnhqTVROMFFBbnJGNUt1ZFZFdTBpR0dHNEMxU01Ja045UExoTDZ6VFh5bEtYRUR0RXNiZmc?oc=5",
+    "d": 1797187680000,
+    "s": "懂球帝",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "UFC 335 - OLIVEIRA VS. LOPES",
+    "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15RnVoR0RPR2dxOEdVN2FBdXVqOXF4WHFWWkJjXy1UT2NESl9yTVRQTWJGeDNYVVJnMWpreW1nRXJpOTZ0aUhwN19ybmVyaXo1TnhF?oc=5",
+    "d": 1797183719000,
+    "s": "UFC Fans",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "« Si ça arrive, on fera un UFC numéroté à Paris » : Dana White donne la condition sine qua non pour voir cet événement de MMA en France",
+    "l": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPal9aVEROTzZkWnhRVlRhYWlHTnVFakJXekxZRGJZemNfTnZSQmIybGtUb0tScHhJTEthRnV3ZnZUZ1ktNGltNzU4YkE1aVdWbGtfYkJ5MFBxd0x3Y1FhWjJCVjBRem1RTkx0RUxSRnBKczRZQ3NhV21FWmtfYTdUQ1NSX0dXYVBLOUJjcDQtbkpSMkctNWgzcGNBMDg5am9fdWZYREw0V1Y0ZVdzd0xSbjJCYW5yU0Uwbm4tNFI3di1Hbk02UjdCM200amFJZHg1amhKb2cyay01OS1xQm9mbFFESXNzWmdJOU93U21ZWEdWUWxlb0d4a0xEc0lqWjBrNmZBemlybGdud2VFdlBnTzJJT0NUVGc?oc=5",
+    "d": 1797179100000,
+    "s": "maville.com",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "[Podcasts] UFC 335 : Lopes éteint Oliveira, Pereira fracasse Pavlovich, Imavov enfin fixé !",
+    "l": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV2tNdklxNWtDemp4ODNfLTBIdU9ZNDEzUENHRk9MZ0pLV2JnbHBuai0zLVhkcjJKaE51NmFydXpfdkFBMmpIakduX09lZFpmeVJpZXNtekViSGVrUzY4aUZnUG9TMUJRb21BZnlyWTBCU25SeldUZ2NxVlFLS25NQWlMalV4eFIwOHowV1ZkdG9lLVNTdm84VkY1V2drSzhJNk1vR1hib1gxaTZkVnB0M2ZubnBPZDJzdi1lTWN6cE5SM3I0TnhHZHhBa0VnRnpjS1hydExIS1pnVW8?oc=5",
+    "d": 1797178906000,
+    "s": "RMC",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "MMA : «J’étais submergé par l’émotion», Alex Pereira regrette sa célébration irrespectueuse après son KO brutal face à Pavlovich",
+    "l": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPYlU5OUx1U1QyZmFLRUw4NGxBeU9GQzV6TmxUcVBoQW84a0VqWVVja0oyNGlLT1puMjFzWm5yUmxWSW5JRl83OC1qZmJ3SlNNcXk5dnJOeHNNV2tfSEJ2T2FGNWwwTHlQUzdLQW1vLVd6dzF6aU1XMjQ5bEU0cWhwWlFLUl9tZGZIUUtCRUk5OVlaaUVlWF9JREdEZjNhaDVUc2hQaGVxOWFTSmhTOFhJQ1Y5MHc4ZDk2ejUwXzFSYjB0NlNiaVB4RVlLTFJGMXVlNEk4ZkNCaF9mNkdlRkZudUZhRTlidjJYSFZteGVJelRkYnFsb2pqRFRHYw?oc=5",
+    "d": 1797170556000,
+    "s": "Le Figaro",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "MMA : Samo Samo réussit ses débuts à la PFL Africa face au Congolais Mouhouha",
+    "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLTFlUFhZQVRTU2ljZmFheDZpZnhER1dYT3BUWjE2Qk83MFRlWWNXLUdEemxnUnpQZklUWThuLVQ2SGVsdGd3Y2tnT1h5UmUyQkd2ZnRhdElQYmNlbEhLdWtwSUFmTnR0MTVBRFNBOWJjV3Y2R0FlVEN2aFpPLVdidTlxaFJDMnBvbkE5b2ZxQ05UVVJrUTlRSldxSkxXRlcyd1pFdFRsZk1EX2hYalhUS3ZPbWdFSDA?oc=5",
+    "d": 1797170175000,
+    "s": "Abidjan.net News",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Dana White : « Nous organiserons un UFC numéroté à Paris » | MMA - UFC",
+    "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSmFrOEpyZEtBdTZEZlZOSDhnOVJKV0xBeUZjbGZRRlR2dWdRcF96clZqTHhMZzJiajFTdEFXcE5OdWw2ZmJBQ0ZUc0pZMUIwQVJPc3E1QXhGU1J0VVVENkd2Qlc0azZyOU9DSFRUZmdLbUJxTEp2Q0tkanRDQmdGYXdEb2JpclcySXU5MUZSZ2dXQ21pdnBKSkRhRWVydmM?oc=5",
+    "d": 1797168283000,
+    "s": "L'Équipe",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "L'UFC annonce son retour au Japon en mars 2027 à Nagoya après près de dix ans d'absence",
+    "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IR0EzUXU0dmJ4aGVrT2k3MEM1aFA3VUtTSDBkWmFZeEItVnc5Nmk1WlFacjNWejhZVS1pSUVmMkx0cDZHUmlTMGFLM3ZxZ1k?oc=5",
+    "d": 1797165300000,
+    "s": "懂球帝",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Jorge Masvidal sort de sa retraite pour affronter Mike Perry en co-main event de l'UFC 337",
+    "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmWldWQWtCWW9kVWhXWncxaEdVN3NiUzlDaHBMSUVKRTY3QnhaVDlQS3VWendGVzRKU1BFcDgxNzhWdWV4MmxfdU5KVzZSWUk?oc=5",
+    "d": 1797163500000,
+    "s": "懂球帝",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "MMA, UFC 337, Nassourdine Imavov défiera Sean Strickland pour la ceinture des moyens - Equipe-France.fr",
+    "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHhRbjZzMVZMVlJraUNEQ1NkTXFVajh0eWVNLUUxek55NXFFSk9GR0lQUUttbjROV3lvR2hMQmdxN2E2c2ZDaTFfWVZ4VGFSbjBLU2dzUWhpaHRGUEdXem02c0s2SjRHbW1mdGExMm0yZTZ1Vjc4YzJ3cVZzQXZrWWpKTFI2em4zMFJOelNUSkJ4QzF4NDhzeG40S2E4blhBaGhxYVVR?oc=5",
+    "d": 1797163080000,
+    "s": "Equipe-France.fr",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "UFC 335: un membre brisé... la terrible image du bras cassé de Calvacanti par Montague",
+    "l": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUXZqNE9jU1ZWajlPVDJGdlRPaVdKbTYzWE96dDhLNXFiRFozTDNidXdhcDdVaFZwaTJScXdKVTVJT05XZ1JLeFpPS0V6clR5OEhDcVZZVFh5YndNazJtVkNaYU83bmpvb1h0OXRrd2xSU0Y1U0hNUzExcDVVdk9ERzIybFFQbXBKTjZBSFotN20tWnZCRjMtWURHYWxRelQydFlpTDlnWmp2TEJyV2FLckVRaC1NUUo0cGg4cEczekl5RGRtTDhhblAtWEI4djZzeUtGejJ2Y080Ym1obERMbXVSYllkMndKRFVv?oc=5",
+    "d": 1797160959000,
+    "s": "RMC Sport",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "MMA : UFC samedi 12 décembre 2026 sur RMC Sport 1 : résumé et diffusions - Programme TV Ouest-France",
+    "l": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbGotOG9xaUhpQ1pyWl9NSHh1azJpR2M1cUNmTWpCS1pzT2FEcjB4eXUtVkxBc0RjeFdrZFZzVS1PTlRsb1RRc1U4X2RkMHlGaFdXWmVYSXp2d2lfM2hpd2VTV0NrdUt0Y1ljM0xQbHNSTkNSOFpCOU1YQkhuWjZnbFphdjUya1djV2loRA?oc=5",
+    "d": 1797157335000,
+    "s": "Programme TV Ouest-France",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Un UFC numéroté en France ? Dana White dit « oui » à une seule condition",
+    "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxPelE4NVF5ZU9zVlUtNkRIWEw1dlNtd1V6UHE1WmRVaGdaTGRlUjVWWFJhUDdBLVRuM1hOOVJtdWg1TUFUbUV5Y0RfSVFyS0JXVUx2ZzZEdjR0bjl3WXBWWUpDa01KbVl2Y21yRnhSaWhmUzgyNlN5OE5fLTFrbEdTSkFVRVAzR21qV3IzU3ZSYVJPdzhZZDJFbjYxYXVBQQ?oc=5",
+    "d": 1797156349000,
+    "s": "La Sueur",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "UFC 335 – Une pluie de bonus et le pactole pour Alex Pereira et Diego Lopes",
+    "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGFFbkhScEszcWJUUE1pS09rd2pfSFpIY1dHa09QdGZRSUw3dk1nME9OTjl6NnBUR21hMXVHVGIwWUZrdEpDRy1ZcHA3OVViblRuZ1hCcTM0R1dvaGFEV2lUcFVOanEyeUZyQXBUamVObEhBV1hwcm5OWjMxSXpocnhyLTdjcmVKdGJFcEdUS0lpeVlKSVdpQ2JvNW5WSDNkWTc4N0UzMA?oc=5",
+    "d": 1797153656000,
+    "s": "La Sueur",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Boxe : Mosquea vise un championnat du monde",
+    "l": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY1podXFCNTdpQWQwZG1LR2V0R3VnSE9qNlpITmczNTFQbXFkRFY3U0h2MVA1dXBTSFh2QTRsLTJ6eGhDemxraTlxRXV3cmI2bTZ3Q2xfMWlVQWZJVnplVnJIdk5FYmFiM3dhZG5zUk4zdm5iSVZNOWQzVG9sY0E5Q05Obk4xaDd1?oc=5",
+    "d": 1797152400000,
+    "s": "Le Progrès",
+    "sp": "boxe",
+    "lg": "fr"
+  },
+  {
+    "t": "MMA : Dana White d’accord pour le retour d’un grand événement à Paris mais pose une condition",
+    "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNlA5NzZ4enU0WXdZMUhOUkZtVDlzZFp1bjFLMExWWVU2b3JuNWZULUJoRHVzVVVEMmV0aEk1QjhNdmtUVVhQZFZlc3poTHNUQmtPSWtjZjM3aVlIZ1lMNjhXX0JMTGpHZjFTNWRyalpUSFMzcm9zMC04QjZZWHIzVG40TFRBOHZOM3BYcUpWSjZpZDFYcURPSW1xbXpBblNDM1JwdUh4Y01sTGRNRjc1MER0SG84UjM3cTItQjY2a3I0V093c3drOWNFX0VwdXdV?oc=5",
+    "d": 1797151807000,
+    "s": "Le Figaro",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "UFC 335 : le terrible KO infligé en moins d’une minute par Diego Lopes à Charles Oliveira (vidéo)",
+    "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX3JGajcyd1ZYX1dWLVpXa1hkdWhtVHpZbHZVVEJXU19nOEZBTlpoZ0ZNZHpfakQ1VjI4VXRXMm1TRVVLWnFBY3VSaW5fQXJLTUsxM2g1ZXM0RlRLNXNTQW1nLWVURlVpNVM1QWZlLWlaX2tLQ0xVOHFxaVBsbHBIbTAybUdid1FJUWV6SHVTU2d6RkxBY3Bzd1NFMFcxd004SVl2MS1UZnpXQS0wZjIzWjhSWQ?oc=5",
+    "d": 1797149139000,
+    "s": "CNews",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Josh Hokit réagit à la victoire par KO d’Alex Pereira à l’UFC 335 et réclame un combat pour la ceinture « BMF",
+    "l": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbWNKZkRXTDAzQXk0dE12cDNnZjdZVjA5cHRtMWZ6TE1UYi14anh4QkJRTFQyN2RrVUVnbUJSbVNtNmo1MzFVRVhQWEZaV3VSa2lFQ2J1amFJNzZGMG92aV9ELWRMOHZtRmt4T0RyOUlPTVN3enpDbVJQanBpTS1CeVBUUkxTbW5JWUxUV2ZnUGFSdElBS1lYektRa2VNejFHaEJHcGltVTBQdExCM3UyOWM2dVlobTI1dkZnejl4bTB4YzB6dnJiUHFoVURRSWpJblhGSnJmVGtjdw?oc=5",
+    "d": 1797147658000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "UFC. Après un an d’attente, Nassourdine Imavov est fixé : le Français combattra Sean Strickland pour le titre des poids moyens en février - Ouest-France",
+    "l": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNcXQ1eXM5ZkFHZnNFYVlVYjRnYUhxaFk1Ulg2amdNRnEzOVVMOERiOFdxQ0gzOUYwM1dmbThYbXZRSmJCUE5RRU80MFRwanRWcUkyYm02aVhwcE0xOWFJTEhVSzVYRTc0YjBUOFo4WXhpY2QzY0VINm5jeVI0UHlDV3Y0Y0ljUUJSN283clFMby1mTVppb01tWHBFR0hWVTlPTG1fVnlHbkR6WkNGdGlFeDZjeDZoNXRKMVNONlRGNkZZcHRZSERmMlJ3RExMS3ZSZ0NITC05NlhERlFmZ0djcnVBdjBCcFNHZkJoQUptR2JwVm1pendMTHpiS1JSNXc0WHZIdkczcXdFMV90WUUwZEp2MDlKcHhzX1pnMlBaWjNwVDljeHUyQ0xkWHZPcDNq?oc=5",
+    "d": 1797146997000,
+    "s": "Ouest-France",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "\"Si ça arrive, on le fera\", Dana White donne la condition pour voir un UFC numéroté à Paris en 2027",
+    "l": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcWpET1NublRKeTNKZmt0bi1MM3IxZ2Itcl96VVF6WVRiLXhEQ3UzeXJxU2RNdTE5eWwwU1RSRUxINFNBbERtTXRrUC15TDJfclNwb3RzUmNHa1BHaHlGbl9UN3RvR1JDa1AzMnhZZVpkV3N2NGVpVVdGX0tnVGpNcnZoTTdkV0tfb2FGa1dDOXBad1ZvSUszaHpkblNqVWU2cjNoMVB5WXJkVzl6djhLQ0F5ZnFyR1JuX1FScTNtQVJ3M1lrU2haSjFpbTBHNl96ZjFGWEFRTml5X1dVYVBwUmxBazFNcWpFQkxxLXJRQzhyZ0p2SFE5SGhYOGw?oc=5",
+    "d": 1797146554000,
+    "s": "RMC Sport",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Alex Pereira met KO un « monstre » des poids lourds de l'UFC.",
+    "l": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRcVZ1clItTkhuVThBUEdlYkRRaGd2Q2VTdGdJWW1WTF9qV2Y1NFdvRXJVUjZoaS1PRXFlQXZfd2pRbUpEY3pNelNEU193Q1JPT2ZzVWZqUWwzRUdWVjU4bGNZS0l1MUljdllXSUYwOWE2VGpZRkt0dDFuVzdBS3M?oc=5",
+    "d": 1797146034000,
+    "s": "Vietnam.vn",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Alex Pereira met déjà la pression à Ciryl Gane après l’UFC 335",
+    "l": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaTctV3JYRFpfOXc2MGZlaHFmWWZGYjdxWGF0WmJsWlRKNndoTndPS1hpcnEtWGE5MkRMUWhwdHBTMUZYOVBZOXJXSmpOMGswSjZyTmlybnJjM2lnWTZUcUFlUTZ6R1JxTUJJMEdob1dGM0o4UUctcHVJbl9fejAxYkcyaw?oc=5",
+    "d": 1797145541000,
+    "s": "La Sueur",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "MMA : Imavov va retrouver Strickland pour le titre des poids moyens à l'UFC 337",
+    "l": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdDVTSDB1dkZjaFFfWnlZanBjNjZrWnA1WmtBeVB5X3c0eDBlM2xuMmVFNnE4aVB6bHRaTmZJdWx0Ym5mT0VyUE1sOHVEc3JmTUVkQV9Xb09McnZjdHoxTktXZkJfMk9teTc2WVpaSDVhQkVoT2VIbVFaQUFWUjZDaU9aWDdmSkhQaWVZT0taeFNSVEw2aEVIM0tmMVV0TzN2by1HYTRRQVNmcFdzUGJMRXlZRlAwVlRRS3ZhblBFQUlSOGoweDltTFU0QlduV1NXbElwSkx3aEFwZ0RGTlpYaXFfT3JJOFA5cEZV?oc=5",
+    "d": 1797145344000,
+    "s": "L'Équipe",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "UFC 335 : Diego Lopes champion « BMF » en terrassant Charles Oliveira",
+    "l": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQamk3R3JmaktSeGIwc1hlWU5FMmJrd1JVd2lEMVlXTTJRT1NFM2R1bmJySktrOF9rVXNncHkwb0ZnZmdQZjVEN1pRbmJOT1VxdVhDTGYtT2FkLUR5X3lKa25qVkxLNC1BRk11QXBfZGhWajJnTndCR2J1aXExNWZDcnFsWnNlcE14VWU3LWx2dzJ4TTF4amptaHlhMU1qNEgxVDFTakFZVWZRaVRoeFE?oc=5",
+    "d": 1797144798000,
+    "s": "L'Équipe",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "UFC 337 – Le retour de Nassourdine Imavov officialisé pour la ceinture",
+    "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZHVhdWQ0LWE3NHFCbnk5RjcwN3RicXp6WVBUZkQ3TUdVc3JRMW5ReTF3V1dQbTJLTzJGdlV0c2tXWl85WHZIbG43QmZpTjJLTzJJRDdaREZQMEJsTzU1eVZoX1ljZVRLYm9UZjdFNHJNSGZpMWlRMkVkbS1sUm1UX2NjX25Cb25tc1hNZ2V3?oc=5",
+    "d": 1797144341000,
+    "s": "La Sueur",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "UFC 335: Pereira met KO Pavlovich et souhaite une revanche contre Gane",
+    "l": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdUJRb21ib3pLdjlEcnRidHZNcmswV0t4T2VkTUstcVBSVnJ6NF9UR3ZIUTJaWVpERWk2amJydzBmRVNqVWtlaVFPMFFaa1BlTVJJR2VCQjg4RWpmeE1ER05SRmVacTRzaTU3WFZSQkFxcmRpV2hsVGl3bDlQQTd0YldvVGNibXJOTFRUSmtqX1daRXlLekU5RnNfSjY2cS1CUDdsekdaQm5TaFVPemdEbVRwVkxkR1dWNGs1TzAyblFxUXFSSTlVU2RWVzRLbzBuTjRDUkxJbUdaUQ?oc=5",
+    "d": 1797143803000,
+    "s": "RMC Sport",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Alex Pereira réagit à son KO contre Sergei Pavlovich à l'UFC 335 : « Personne ne va m'arrêter",
+    "l": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZFRpR2d3Z3FVUjE1REdNZGhwR3BBUmVxYjNPRnhkSDcxUzc1cjJZWXpma2NIVmpBTXAzSDEwZm5nWVVaVnFiSnFLMXBkakowMG1VSmN5ZUE0YmhJZXkycGZPR1VwOS1kR3BLWWZCNjMwdTFBcjZId2VLLUkxNlgyTlhrenY0YlRTTUQ0Yg?oc=5",
+    "d": 1797142882000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Max Holloway défie Diego Lopes après son KO à l’UFC 335 : « Je suis libre en mars »",
+    "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXdWdWJHSmdoTk1JWDJfSjVrSlV5dko1VEZ2ZmxLaVRKM25LUEhUNW5HN2RnUjdFLUpxOHRIUUxJeHU5OHk3UXVKUmE4dzdkOUVwUW5XYVpxZ1o4UVdHUVdnY295bUZ3eEd1ZGd0b1FrRS1YV09TWnRwWW5HdjZFYmNjdk1MS2c?oc=5",
+    "d": 1797142353000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Des KO et des GROSSES SURPRISES, le BEST OF de l'UFC 335 à Las Vegas",
+    "l": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMDNZQUQ0Y25nNTc0cDRlem05N2Q2Njhzd01TQVQ1YjlHNzgxejdlQ09MNE9XNEZmQ0p5MWpjUU5MS2RZUWZoUlRjNFJUZEQxUjZWZVNmRWgyNGRpVWpLMzF0M2hNNVNBRUhJUnAzWENsYlJFSTM1MkpYeXB0ck1EdmJsanFrU0tCa1hIRTNBaWNDeFRPTFZzSjZKQjc3Z2xjaXJXLUhGd25FVzZRem8xWXVjeGF3a2NoenZmdmxCaWp3Zjlfb3U2YzFwVE1zMkloaU9raWpMQVVVamk4TWhj?oc=5",
+    "d": 1797142089000,
+    "s": "RMC Sport",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "Video UFC 335 : Alex Pereira bat Sergei Pavlovich par KO au round 2 et remporte sa première victoire chez les lourds",
+    "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOTlxTHVIcGJrWWFqdmV4LW5RbDZhLUZ3MzJfSDZOLThESmdIRXhpUHp1RDFTZl9wdGlkSUMxLWZGNEtmbmJYNm1vTU9uX3hpS3F2WkhxWDNrYl8wM3dZR2N3OXRoT05kZmFBdXZXMHdLeGNkYjltVVp4bVljQTNaUjJSZS0?oc=5",
+    "d": 1797141427000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
     "t": "L'attente est terminée: Nassourdine Imavov obtient enfin son combat pour le titre à l'UFC et sa revanche contre Sean Strickland",
     "l": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQNFNUY0ZIenUwTXRSRXVPTVA5eTF3M0RmSmlWcWRib1ZIejNDQUdtNWYycHdKdUdfbTNjOFBBZ0tHcWh4UTVEaDJTRk5OM280aEVTN0IycHZ1ckI4M2xrN1BCRVoxNWJOQWNHcV81NThDWnFXUTVVenJKbWFkeTQwMWJJQ3RGZVI1N2VGNmpSRGZNZmhGdmdjazU0WkFZa0ZzZ01WVG4tVXpGSVhmTU9VT2NXTHI5TDlKajJIWmdIeFh1Nklnc0E5RTM0SGZoV0xfX0h0YlhCWms3MlZCOV82U1JHT1ZwN3dwbGxCT3FNTGJldzY2cFh5dHBTUG1EYVNDV3U2UmZlVnF2a0JDRkM0aTd5U2Z1VXZONmxxTGJzS2hIbEZEYWc?oc=5",
     "d": 1797141150000,
@@ -8,9 +400,25 @@
     "lg": "fr"
   },
   {
-    "t": "UFC 335 - Historique des bonus | Las Vegas",
-    "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zbXRsbzNjQS05bk5sb2tTb2xXdUdDYkRyN1NlSDJmcDVtcUthMDROX1NvOHAwOWFrNVhzZUdSRTFrbjl3bmJ6RXBtN0F0X3lSd0F0SWZoeWtWWWdQWEZBQ3htY29UclltdWZiWktmMmpSMXJrRW5ZdGtjTUo?oc=5",
-    "d": 1797139947000,
+    "t": "Video UFC 335 : Diego Lopes bat Charles Oliveira par KO au round 1 et remporte le titre BMF",
+    "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWHpoSkNlRUpfYk91Ni1MNnNZNl9RYWFDYWJnTklNOW9Tb3ZsSVJaSVNKbXcxLTZyOUhFY1dSc0UxdncwSmNCdTZPaEUtc190SGI0VVktaXlyZU5vMDRab20xMGNlWEQxbmxheGFPelR2bUpTajhsNVhlV0JLOUJwTFJ2ZXROUW5UYWVIbnp5R00?oc=5",
+    "d": 1797141083000,
+    "s": "Boxemag",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "UFC 335 : Oliveira parviendra-t-il à conserver sa ceinture BMF face au redoutable Lopes ? (Résumé)",
+    "l": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPY1F1WEdSNU1zV1loYi05czJHbUJ2ajZGbmtYejVFSHNna2tkQUlRRFBnY05Cb0dfb3RDam02R2lod1BVc3RDZWtLRFlObVpRTTRhMncwYzV5UG1CZ0FmT1cyM0JJenpFNXZSV2hhZFhLZTFDS2kzSkM4Tm8zMi1xcEZ1OHc4Z2xJY0ppRWNFR1M1QUluOTFrT3dhSVBnNGJjd0pRWmFVZk45OTVWNUJQbEpzb0FtRDFGUjJmSU1IemltYlhST21YTDMycE9BMExzZnREZmRTTDV5NTBETTdsdTJTRXoyekxyUG1Ta21MUXRQN0VJLThXSmdMdTlaOU5I?oc=5",
+    "d": 1797140891000,
+    "s": "RMC Sport",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "UFC 335 - Les salaires (estimation) | Las Vegas",
+    "l": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdlBQRlJBRzZsUV9vUk5pVnJNd01UQTNZY1J2am5BUnJLckU1ZkQxRG9lLTNxWno3U0RRbV9yMmxjd2tTa2ozNEhnSnRXaVVyYmZwQ3RxWHpZN3hCT2JYTmtQM2FRWjFIMEkzY2NXWmtaLXY5MkJJaVZDT1pPVm00cw?oc=5",
+    "d": 1797139882000,
     "s": "UFC Fans",
     "sp": "mma",
     "lg": "fr"
@@ -40,14 +448,6 @@
     "lg": "fr"
   },
   {
-    "t": "DIRECT. UFC 335 : Lopes terrasse Oliveira en une minute",
-    "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UMnhaZktzaUV3TGp2ekZ5NVdEY0VMRWNYd0o5c1hqMEVhNjJkekJLVzFtdUZFektaZGM0MXdKd0dPOVhOVU9sblBJSmN4dFdpa2FPcDN5aHhqMWJ5d250ZHVlc2s5djF2eVE1eg?oc=5",
-    "d": 1797138335000,
-    "s": "L'Équipe",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
     "t": "UFC 335 – Alex Pereira éteint froidement Sergei Pavlovich",
     "l": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTVxWTVDN1p4dDN3ZHA1MGFCal9KQXdpZXFKMUVzUWZ5OThSWjNzc1N6ZDU1dGRPWHVKeVJqbThBZUNlbmZWQ0FOMU5RX2xhdjlrMURMTG9oMjJSNlFpVnFQcWJFRWhWelhLaUVwamd5NS1EQkpZQTd5cDFKd3VVUy1paGl0NXcxV09oUjFHOA?oc=5",
     "d": 1797136841000,
@@ -56,26 +456,10 @@
     "lg": "fr"
   },
   {
-    "t": "UFC 335 : Brandon Moreno fait parler son expérience face à Charles Johnson et s'impose par décision",
-    "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcXUzb3AyVEdXdWhFUmthOWU0VjZNaExHUzlQeXpWbnhsME1qdXBtR0lzWVBqajFNaHZCZ2Q0Sm4zNEtKY2syVWczcU44YlNRaWZZVy11cEx3YmoyU1d2WmVaX0FVQjV4Z19KN0c3dEdYSmhYYVJQSGdHNXFGMkJXWGZlUTBTQ2pmemVnaEV5Qk5GelRVQTJrR0EwYkxheFg0YjIzNEg2UGlHZjJXUnNHU1ZuUWdvblJ2X0J5anlZZFgzMVRfUVlibUN6SQ?oc=5",
-    "d": 1797135099000,
-    "s": "UFC Fans",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
     "t": "Hexagone MMA à Narbonne 2027 | billets de l'événement",
     "l": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YcVRGdTRYSkdEQ1dTMHRmZU1GSGFCZlM4OExZMlo0eXVQZ2NGcDNsWlVrR0xMRjFpQmNUYkYwdmNFRFVkRlFHeFphV1ZGa3luQ3BReVpJcHpfbUYtdWEzRm4wdkxob1J3?oc=5",
     "d": 1797134535000,
     "s": "jds.fr",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "UFC 335 : Jared Gordon s'impose par décision unanime face à King Green",
-    "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMk9vTkpNZHNEVU5vRnNCOWxlYkZmTXhJaGJXU2ZqWVFhQTlwWi13eHRuZDc2VTZvZ3BVcHEzWThJNzdmejRyMTJYWDN0Sk9pWHpWeXlKa3diakRvMzVtS1lmUXZnT1NsTnNkcUllQ0Z0Rm5ic2VOczlEdnRvZXk3b21VZXkzTGtsaEI5MDhxZF9POUtuMmsyNzZoWjg2VHRtUXEwSQ?oc=5",
-    "d": 1797132656000,
-    "s": "UFC Fans",
     "sp": "mma",
     "lg": "fr"
   },
@@ -96,30 +480,6 @@
     "lg": "fr"
   },
   {
-    "t": "UFC 335 : Ethyn Ewing s'impose par décision unanime face à Kyler Phillips",
-    "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWlpDTDFJMnM3bzNhclB1LUttUnBPVVBDeVMxYU9wSWtRR09veFJSUVdBc1JnY3NtTElzVWRWNXB3cEhDMGdvak85ZjBXaTNMblYyLV9LajRadTFFQlR1c3lZLWZaeHhKQk1QQ2FGZHRUY3h6LUhfWTBXb1RXcXVUU0p6WDRMMk54cFJvcXRfcU1TRjlya2ZUTjJMd01Ja0NyOHZ1RlJad0c?oc=5",
-    "d": 1797127755000,
-    "s": "UFC Fans",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "UFC 335 : no-contest entre Chase Hooper et Chris Padilla après un coup involontaire sous la ceinture",
-    "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObnVaMHNhRmg0ZjhhVkJKTDJIS19ycWNXUklSRV9DY3FOLTNydVZETE5TdHZZaGRzLTRXNXBIVms2QkcxRDBwT1ZwNEVBRlh5VmZQYTVUVEh3dGdDYlgyYTRSaUg3dGFrbG5xVS1qN0JFVzhZZFVmS1ljcHVjSUlQRzV3cWx3bnRiYTIyQ1Z2cVExTHpTN0k4bk5UeG5sQnNpeHZuaW55am0wT29jRnc2TlBER1NndWVnN0dfWTNXdFZKVkN4bG05bjN4X2I?oc=5",
-    "d": 1797126093000,
-    "s": "UFC Fans",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "UFC 335 : Cody Haddon soumet Chris Gutierrez par étranglement arrière au deuxième round",
-    "l": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU25iMUhXTjJ5MFhJTzNrZmplWVNKb1lBcHRwZUUyMnpHakNPTkhqN0MzWVR3XzlqMFpiNFN1Nm1mWmc5ZnVMV293aGpNX1Ixb3RVSlFjYWh2NTRxQ2tBU1N5cl82c2FoNFEySkQ3TUdrUlVxRHVWZVVLQ2VoaVA4VzZlVGdpTzBTY1NlLUhzRWJESmNzOUVzakhLek5RS05lMndMdi1mQTg0ZndxOExhdmVDaEh3MW5vNUdn?oc=5",
-    "d": 1797123670000,
-    "s": "UFC Fans",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
     "t": "Hexagone MMA à Évry 2027 | billetterie",
     "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hdkVFN1VSbjdxS1M2b2p2SXV6d1VZdmJkTmJrUUNYcS1pM1VRNFI3Wk9jcWlJTFNIbWhVQ1MtYTQ0MWFuYVdhc3AzTkQ4M1VxNDJQbVo5RmhLRUZsU3pRWXNQdS0?oc=5",
     "d": 1797122461000,
@@ -128,49 +488,9 @@
     "lg": "fr"
   },
   {
-    "t": "UFC 335 : Junior Tafa met Quentin Pasley KO au premier round et crée la surprise",
-    "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1M1Tkk1SXVqcGtPLS1JVzVSbmR0RmxHdjV5VTA2ajdBdkx6Z0JHWlNhbXVfcGxEcUJZc0l6QXcyN2NraUxDZTJpY0IwNmlmSnZoQUFzWWhSdlJNWnJYbHhmNzRENnQyZFM3RUxXWGRDOGlzX0o5ZWtFaVUySGhjdE1XMkZ1dkJXWHFvekxQVTFCMnVQV3c5S05HX2NUVS11OUtXUTM5ZnZFdDBieFY5cUln?oc=5",
-    "d": 1797122009000,
-    "s": "UFC Fans",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "UFC 335 : Michelle Montague soumet Jacqueline Cavalcanti par kimura au deuxième round",
-    "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZUNYRnlzR09iM1Vxb0J5VHlGbUpsYnFtRGZObWRVWXkyT3hoZ0ZreDV4b1lZUFlJZWk5MnphbGF4TUIySnF5Zk03eTFWSWs1Yk1pOERVZzJoZzJOZWxNZjNQbm53OC13YXgxak1jdWZXYzFsMUdxbllsckVaYW9EV2RIOGVYb3NTbC1IallqMHU3b181NWtRVmQ4WHQ4ZUFleXROTEI2aUtTVEJfeGhDMTVxeHk0ZlpG?oc=5",
-    "d": 1797120503000,
-    "s": "UFC Fans",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Umar Nurmagomedov assure être « à l'aise » en striking malgré sa base de lutteur",
-    "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UcFE5SDMxWUdrOHN4ZURHVTdpekZLUW5qNHFweDRaY0NEZzVmbFRYaEJ0YjVHUm9GOVBYWHJOc1BVMHI2T0FHMVk2N25lYzg?oc=5",
-    "d": 1797120120000,
-    "s": "懂球帝",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
     "t": "UFC 335 : John Yannis vient à bout de Malcolm Wellmaker au terme d'un combat disputé",
     "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVkw2b3V1MEZNaVUzbVYybko0bGxCeVI0Wm5UaWdFVURZTXk4ckVhd1VmbVFTSVU4VHJhNER1MnNmNGRVV2lweEdUYk1GX0o2Tm51Z3RQX3dBUnlMNUI5djJBWUJNUjY2N0pqaTZpckI5T2ZURGVZZGRlV0RQNkNUOWN0SVlDVmNnX3dmWDhvYVZiV1pqSDAzcWpwWTVtMkVjdWRMaS10cXhmZm5QV2ZQanFnNFRTQ2M?oc=5",
     "d": 1797119170000,
-    "s": "UFC Fans",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "UFC 335 - OLIVEIRA VS. LOPES",
-    "l": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15RnVoR0RPR2dxOEdVN2FBdXVqOXF4WHFWWkJjXy1UT2NESl9yTVRQTWJGeDNYVVJnMWpreW1nRXJpOTZ0aUhwN19ybmVyaXo1TnhF?oc=5",
-    "d": 1797118496000,
-    "s": "UFC Fans",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "UFC 335 : Angela Hill signe sa 15e victoire à l'UFC contre Shanelle Dyer",
-    "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQVZ6T0dONFZKVXZtRm43bFlwME03YlliRzhVVUkwWUNZalVITldheXNwbE1YTmVCZmpXYXlHRFNXM05EWGk1dFcyMGZXQWhiMVFMb0xxdEV6NlJtbXFnMjJXOXBWeS1scmlNVFk0U2tDM2cxRzVaRk83dXpDOTIxRDczU3hsMnFxWnFsQU9Jb1dOX192NUN5SUJvb08wNy1qanplU3k3TQ?oc=5",
-    "d": 1797117475000,
     "s": "UFC Fans",
     "sp": "mma",
     "lg": "fr"
@@ -184,14 +504,6 @@
     "lg": "fr"
   },
   {
-    "t": "UFC 335 : Roque Conceicao s'impose par décision unanime face à Nilson Rojas",
-    "l": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTnJ4M3Qyc0xfSmVKdk5ib0wzZ0g4aGJ2a1RJTlp5X3BkdzJrOXNvLW1EcDkzZlNMRVdOUFhIZUVpSlF1WTR6czFEdjZMSUNYeHNPWXFZVGp2TWhodV9GcXgwdE9ya20zc3g5V05TWkFZeVBnQ2dqUmpVNnhPWDVmTGlQU0drM3U3Z2NwRzBhQlpNSDhwV0p0WjBsVlBIclN4bkJWaVBDQUJpZTg?oc=5",
-    "d": 1797115411000,
-    "s": "UFC Fans",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
     "t": "UFC 335 : résultats complets de la soirée, tous les combats",
     "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sMGZtVmFSZnlFLTNVT2tVN1V2R1otcHlzRjFnSFVIbHRpR0JHb21fbTd0YlQ4Mmoxdjk5cFlHWnV0MWlscmUwVThuRFFOaEI4Vll1YXBRYUdsUHJXbEZSNzdJbkRpdzVVck5QOUJBZllDZ2hYOGdTS0Nn?oc=5",
     "d": 1797114937000,
@@ -200,18 +512,10 @@
     "lg": "fr"
   },
   {
-    "t": "Bobby Green vs Jared Gordon - MMA - Date, heure et Résultats - Combat",
-    "l": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2M3NNMk1HbmR3RV9oVUJFSzJhVDJQVUwyQ0JmOTFSaUpmUGlFRDVPSTZuaWRPUTI1bEgzMWpmMS15R0J0X0pFWXgyRG1sN1ZLX2dXM1hYNzI4VldlX283dG1BbWI0US03WW9Rc2VrbW5iemhOUFE?oc=5",
-    "d": 1797114600000,
-    "s": "Boxemag",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Chris Gutierrez vs Cody Haddon - MMA - Date, heure et Résultats - Combat",
-    "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WeUdVT3NiSExKeTlIb3pCbzFEMjlFOWNiREdYZGdlM0Foc25VM01zM3dpRU5GUEg5V1Noa0tCMERqWmZja0lJbFVVUXE3Y2dEcTNaNlFvSTlaUE9sMVRna2JObGZIY01RNnZhWjZQeHkyMDJLcEJZODhn?oc=5",
-    "d": 1797114600000,
-    "s": "Boxemag",
+    "t": "UFC : Spectaculaire K.-O. de Lopes; Montague brise le bras de sa rivale",
+    "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV3FTcUlXM3dxOWY4SXZLWk5sMmdwa0Y5Z2FTdDN1SVR4OFVhTjlxQlEtdlBxdE5tMGtMcm1oSmpPQ05zSkNwRkEyMldvOVpoMDNvOV9zeXhONURQWEg3Q3Jqb0NuMml4MnJVNUY0bWlLSkQzYkdRZnNNTXBEcS1XdWh5Q0g1M255SDJOc0JOUHh4QnZUb19zVFNnSGF1TFVD?oc=5",
+    "d": 1797110340000,
+    "s": "RDS",
     "sp": "mma",
     "lg": "fr"
   },
@@ -220,14 +524,6 @@
     "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yNGNyT3JnZmlfcUJBa2hTdWFWTTVxcVhXMjM0eXBlalVkYVkwc3BJVlNRZ2ZTTmlXM09MYWNyM0p0dWFhWDhmQTRFNjNLLTZ5R2VUc3IxNzFFcElGQ21lenB6THpKN042UjRyOA?oc=5",
     "d": 1797108714000,
     "s": "jds.fr",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "UFC : Spectaculaire K.-O. de Lopes; Montague brise le bras de sa rivale",
-    "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV3FTcUlXM3dxOWY4SXZLWk5sMmdwa0Y5Z2FTdDN1SVR4OFVhTjlxQlEtdlBxdE5tMGtMcm1oSmpPQ05zSkNwRkEyMldvOVpoMDNvOV9zeXhONURQWEg3Q3Jqb0NuMml4MnJVNUY0bWlLSkQzYkdRZnNNTXBEcS1XdWh5Q0g1M255SDJOc0JOUHh4QnZUb19zVFNnSGF1TFVD?oc=5",
-    "d": 1797107160000,
-    "s": "RDS",
     "sp": "mma",
     "lg": "fr"
   },
@@ -248,6 +544,14 @@
     "lg": "fr"
   },
   {
+    "t": "MMA : PFL Bellator",
+    "l": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSVEyVUdXRjljTlNfbmNmYjJTRjB3dGNLS0pNYlJ6cmRxckdkNkhYSnNReVZDSWZxQ2lfU2RIS28zRzJIcGlMU2dWbnRJR3lGTkRYbUtCLUVZMUQ1WnA1czB1dUtsc0FwLTlzaU15Q0tPZ0ZJNlV0NUJ5YUJQemxyYWZqbnJGNHcyazVUVg?oc=5",
+    "d": 1797105041000,
+    "s": "CANAL+",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
     "t": "Pereira vs. Pavlovich, le dernier face off avant le chaos | MMA - UFC 335",
     "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbVc3eXI0dzU1aThHM19sdUdUck1EeVNoVUtHZUtqOFdYTWF2MDU1REdKTk1TS1RpR2hRYk9INEVHMlVXbnoyUDJZOEJOZURyQmdxS1JOX2V5ZTdDTWFCOUsyVVdwWjIyX21zZVJpdjhXeEZIcXNDTjZIM24xbzBodGQzQVA4M0hkU3N4QlhPa2VaU0YwcjZsUTdHV2hodWhWTEhKYW5sVzc?oc=5",
     "d": 1797096855000,
@@ -260,38 +564,6 @@
     "l": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaTZLTVhsRWlYbktCVk4wOW9hSkNqQkRWZWZuX0s5MEh2cGh3eFFvaFZPcERYZ0hQa3V6ZmdLU3BzV19MQkNhZVBCaGJGay1iYzQzeUJ5UDc5SUJFWVZmVWItV3JXajBEMTdkVHlKdnpfSHM1UlI4MFdHbTRDZVdNVkpHczhCQ2xEdzNoNEFsWXpPbEZVRkRnNThUbWREVnc3TlhhcnBfTEwwYjljM00xWEZLaVhibk9BRGppaWNfVnNQMm4ySGhtbHY1enBEdm1TWFRxM3BNQXY?oc=5",
     "d": 1797096764000,
     "s": "L'Équipe",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Oliveira vs. Lopes : l’ultime cote avant l’UFC 335",
-    "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZGNSMmR3UHFneGxpUnpUa2xheTZMQUZnRThuU3p5VmwzZ2hvVlBYUEY3MU1rYlZvRU00bnNRdWhVVFZ1a2ZYNGd5M2xkVTFGNDYzUGFCdldlTWxWcm41VFBVM2ZFM1VKNU81TVh2dlpyR0FNREdTUTNxd1FmLWpZR1NB?oc=5",
-    "d": 1797095841000,
-    "s": "La Sueur",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Pereira vs. Pavlovich : l’ultime cote avant l’UFC 335",
-    "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTmgtWlBXTFA0anBmVE9ydmMzYnVkd2tnd09CQlZHMHo0X21JYTlBamR0em90SDVoZGRUMmpEUDEwM1VuSWxRY1FtNUpweVN6eVRHdUFvbDlYcll5eTJ4MEZZa0RBZDVuMjF6VDN3YnJUNEYwdXREd2c3RDctaUtDUWxVelo?oc=5",
-    "d": 1797094643000,
-    "s": "La Sueur",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "MMA : UFC Classiques, à la tv",
-    "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTEo2OHVSb2VBZ2pMMllwWi1OOGprTHFLN0NqbjJYa015X3J0VUp1eXYxVmQ1b0ZpMFBBVXdqUVhYeU5uZEJDMGxsNmpOSlVTVWdBZVNIZG0zSjRMSEJaU0JrRTJOTm9YQm0tNFg2eHFWOFJqS0E0el9razlTaDdEV2ljdkxqck5KekRGTTlBc3lYOGpuVUlIN25CZGdkaHVMUHZhSV9UWHNROXpJMmdDSTFn?oc=5",
-    "d": 1797092943000,
-    "s": "Linternaute.com",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Alex Pereira revient dans la cage : voici comment voir son combat contre Sergei Pavlovich en streaming - Ouest-France",
-    "l": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQWWpQdkVJdEE5azNhS1E2TGxWN0NRY2JKb19rMTVubEdIcUFtbUNXeDd6M2l0T2lrckdSaGFjZThuZXhxSHktMlRHeUdXcG1rbzRJTEo2UlRSbkdEVUlVUFB5bXRkR2g2dUVsU3JKV2paajg2a2pjN1B1M3d2QWtLSlgwWWVCSVNMX0IybzlabGdEZkYyT1l6VlcwelNEdkM4RTRodUlmYnhROWpLb1RHSlBEeWQxSUNXUzBNaUlBSnBSSGp0RExxUXlnM1Y0ZkVnYUVsZC1TQjhrRjFXZ1BwVFF6OGlfd29TYjRRMFBTWVJZODlhTlhYNGNIVDlCSFF5RE9LVHNtVG9xLVlpUlNuaGFn?oc=5",
-    "d": 1797092043000,
-    "s": "Ouest-France",
     "sp": "mma",
     "lg": "fr"
   },
@@ -312,26 +584,18 @@
     "lg": "fr"
   },
   {
+    "t": "UFC 335 avec Alex Pereira et Charles Oliveira : tous les résultats",
+    "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdEF1d0hxRVFLdWJ4TURCWFZlUXh1dTI5alpfcEVkVDhKNVZlSTM2akc0YndWTjR5c2RuUkR6M3lmb1c2NDY1RHJJdGdoLXVrSUZQSE9LMVpRSGxkV1g4bU5xUVU1Mms5XzA0bmFQWUEwaDFNMS1CX2NDN2RPNUEtT0NIaGNpeUFaUDdKdzBUSHA?oc=5",
+    "d": 1797089400000,
+    "s": "La Sueur",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
     "t": "UFC 335 : Oliveira – Lopes, heure et chaîne TV des combats",
     "l": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVG50eDVFaWxPVThGbTRRM3Q0a01XUUE1d2FrR0pmUmtuOGFSeU0tMENWU1hyTTNHN0JzR0dnZU51cEF5RWo4blBxbXpmTmJUUVQyX0JfTzI3OTBVWk5hQmFIUXltbWN2REF2X2lYdG9UM1Q1VjlIODhLZGh0OUJweGMzOG1zQThCQ2RrTW5NQ3pkRjdGYW05V2xJRGZxN2RMcUQtLVZ5VEZnbkRyVnhZM1JOcUFCRFNkQWlFYVhTOHdsVUV4SjlmNUNWT3dhQWRsNGZib0dIZWFETXdTRU16UlJFeFFOYktzQ2c?oc=5",
     "d": 1797089256000,
     "s": "Sport Buzz Business",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Josh Hokit fait une proposition folle après le choc Fury vs. Joshua",
-    "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUWlrQ1dSLU1BaExwbF9fTGMtcG1kVDZvVkMtZHF1eHA0U0Nad1pON205SS1tOVlUeGhiR1hITU5Kd1YzdnVXQmRzSlBuOXpZeDNmdGhRVTQyek1SQ25DZmhNZ2QtWjVWekx1Y1YwY0R6bTNHbGJ4Z2kzNnBMRGp6VzMxWDMzbnhtbXItdHFpR29XWVRJX1VVLTZ1bUtzdw?oc=5",
-    "d": 1797089238000,
-    "s": "La Sueur",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Une légende de la boxe réagit au choc Joshua vs. Fury",
-    "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3VvOEFGR3pOY0F3Y0sxMzd4NUdUelFHOWl3S2RSdHZwcG5tM2RuX2RZUGszVEtxeEttQ19JY2NqSWxBUV9PU3EzOVhkdk9DZERXNWFIc0Z4U01XY3ZTOU8wdS1veTU5OG52c3FxX2dxUkw5QTloNG55Q2wtUW5xRlN2bVctWklEc09n?oc=5",
-    "d": 1797087438000,
-    "s": "La Sueur",
     "sp": "mma",
     "lg": "fr"
   },
@@ -344,66 +608,10 @@
     "lg": "fr"
   },
   {
-    "t": "Anthony Joshua connaît déjà son prochain challenger après sa victoire contre Tyson Fury",
-    "l": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUU5jRzgxeDNBbDJFWnBwODM0dTBaLUFrcW41Y1dMQWpMdWdHWTV2VlR0VTBGVGx6NTRrT1FsVnh3emlya0s3VjFEMG1oNkpaSzFnT0J4QzBERWMyOTNhWEYwaEdFS3JXdEJQTTdVTkpYWWZISUhxdVczTUNEMkFfQm1RbkhzUWlYUWFQWmF1R0RISUhJVV9vVVF5ckdTMHFCQld0QVNPR1dLcFlzRlo4TS12TnBwZUNma3c?oc=5",
-    "d": 1797080538000,
-    "s": "La Sueur",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Alex Pereira fait une confession très inquiétante avant d’affronter Sergei Pavlovich",
-    "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVlZTVWU1YThueWFlUEZ1MS1mTUc2b3ZDeFpfZVQ1Uk5HamZSZjRWeF9oNVhtVjF6Qmk0aE1fRnJucjBCSXZQMzR0cXpaSXB2NmlZbGdWUVpDWXY3RmZSLUd5OW9vdXg0UHpGUmFfZDJacGxXeGxjQ2tzZjNPWnhaU2M2RnpnVHlUMk9GZFVsNzUwZWw4M1RvSmd1c2dhN24zdUI0Skg4emZ0cktRZmlreUZ6OUQ?oc=5",
-    "d": 1797079932000,
-    "s": "La Sueur",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Tyson Fury réagit à sa défaite face à Anthony Joshua",
-    "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUFJGcmNxMERxdVN5UXRPRmhDTnhQMDBDNzdOb0Uza2h4dUdYa2JhSWxqdEVuNTByNl9yTGlaVzFJUUhyeWd5dGEtZExBd21tVWk2bnF4N3hKTmZYZkdVeW81M3NBclNXWE1HdjdHMUtCZERaWTM2bWpUX1BldG9vZkZPeDN1OFVDaHQ4?oc=5",
-    "d": 1797076037000,
-    "s": "La Sueur",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Anthony Joshua rend hommage à Tyson Fury après sa défaite",
-    "l": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUUdxbm5qdXdzZlJWRUVJN08xMlZDd25nREo2U2lMZHVVTHRDeUtPUkZ4ZnFNVEpQWDFFUWJGOGgwdmZzY2d2TzgwR1Z1R2g0Y3hXc3RyNHNoRjl0T2JtYjZQMUF5N2U3ZV9UOENxX3g4bF9JVlN2RmpxQXV1U21nRUFTSDFmSnhiUERLMmFySzFnUQ?oc=5",
-    "d": 1797074837000,
-    "s": "La Sueur",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Jake Paul réagit au choc entre Anthony Joshua et Tyson Fury",
-    "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSUdqWkQ5MDJKS1ctZ1NuN2syMTNsMVUwRkpuajFIblllSFpnUjBiVjh6aEd2VmxvSmg3RVZvNTdqaUNidUFqcjJLRENTazZDMWtKRktQZzcwbkRYdGpNRTN2ckRiWFRRTkJEQTcyRmt6SkJFYnhQNjY2aDc3amhYZVkwcWpORG5OZkd4OFdCV2pzeTlr?oc=5",
-    "d": 1797070936000,
-    "s": "La Sueur",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
     "t": "Un TKO fulgurant après 48 secondes: premier succès à l'ARES pour Assita Ouattara, vainqueure de l'Arène sur Netflix",
     "l": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOQ2tIV1FFWlhoT0tZa2VtNTRHdkhzdkR0QjRGeDNjdDNCaXRSbDZBNElnNFBSNWVzNnd4cGYzeUNMQ0pqbFl1RkszTWJrbkN2bWQ2c1llaEgzcGJmZURTT1J2M2pPM3JqTjFPZVRIeFdMcmRzMm9YSTRwZ2VhRnFhRkJ2UEFsdkc5SklydGNTWmhzSHB0Rk5JMEFDSEd0YUxKSWFKV3ZtYTNLTDBKWm4wVHJDQm5sMTVFbWRUT2RfLUkwclJCd3d4QnFJN1FNT0VadHVTQ0t0RTVGYWQxd25ySE9nQzNuZFhJM0FDTlVqM0RObHlxaGVUR2M1aXBWWml6T2dQeUdVN2hFdHQ3X1BZ?oc=5",
     "d": 1797066072000,
     "s": "RMC Sport",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "UFC 335 : Oliveira, Lopes et Pereira, une soirée exceptionnelle à suivre ce week-end sur RMC Sport",
-    "l": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVk5tQU9SRGZkcmVnRkJILUZHanVrRHlnV1N1SG1CMDAtM2hCNjJySjJDOVc3Y1JpQ0FZSE5hTHBRdkF4QXM2WjBqNWtsdlRhclhKSlVuaVluX0hBUmlIUVgzUEFjSktabnlpc2tyN0FlRm1IcXB0YjBZVWpURmhnV0VSM0k5cXZRT3dTU0gtZEZiWUFNTDVIclFXalpaWW9sM0gzclNXMmJVWXRuNENwTF9BOTByVmpDdTJxbFdHWWxtWTVmOVVkOXhQN0FxS0ZUNVhB?oc=5",
-    "d": 1797066000000,
-    "s": "Ariase",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Battu par Ciryl Gane, Alex Pereira joue gros ce week-end à l’UFC",
-    "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM1V5amdPR1RzLWZkaU9McF9FNUl4cUg4UWRDMUlORGp4NURaYnlvYjQ0TDZNSUpoS01hVDVzZDhjVWswVGlFSmNqdERRakFlVXJKU3pqTGpVc3puNVhrZ0taUXVBQmh5ai1TalROVVg2N2d0enloemZTLWFIZHJEb2hYWjBRLWlaMUFnaldKSmpvT3VaRjRvMHFBRzJMM28tWTRZRmxMbGtwNFdSR0Q4WXo4RElObW14aWlPdV9SQQ?oc=5",
-    "d": 1797062400000,
-    "s": "Le Point",
     "sp": "mma",
     "lg": "fr"
   },
@@ -488,22 +696,6 @@
     "lg": "fr"
   },
   {
-    "t": "UFC 335 : comment regarder Oliveira - Lopes et Pereira - Pavlovich en direct ce week-end ?",
-    "l": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPd0Izd29BTmljUXVPZUh6b2FzRERTTmp6OUNYY0UxQkpvSnFlV0M4WDNGZHE0M0dkaTh5TnZRZ3lCcjZVSWkzeHVhWG9HWG1GYkRBeG9pRHR4bFdJRnUzTW1sdFZNVjJ6SzlyRkVZQWVwenJ5Qy0xMzY4V04xZFh6OGJ4dkFpVEdVbm12NHBuekgzekdudGhwYXF2WEJseXlWbUZiM2ZfTkJlQVhxdnUwZ29ZZVhUdlZseEdqUzl3QlZOMFNHZ1NuZXFWSzNSdEZaT29jaEM5WEl1aUFJdzk2bA?oc=5",
-    "d": 1797015601000,
-    "s": "La Provence",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "UFC 335 : à quelle heure et sur quelle chaîne voir Oliveira vs Lopes ce week-end ?",
-    "l": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNmttS0VJX3ptMXdBcnJ3bGtEWkFWZ0dfdmFYanlLR0o2Ulg5c3RnUWZWdmdHYnB4aDdQTVh3X2RtYmZLd3VCVzdpVFBJZ3R5S1JPRE5RMGY4aXdsRTNOVW9qTXFzald3amJnb2Z3QTZ6UWxNT0FvczJEczkzbmNNMnNYUTZMOW9qRWl0NkxnQUl3NE9WekRDMlVvR1pISUY5VVVqV1dpbU84U0NVaDBEQ3NIbFJoRHpGUUMteEtzVmxZc2ticzBuaWYwWGN1eVRHSnc?oc=5",
-    "d": 1797015172000,
-    "s": "Le Télégramme",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
     "t": "ARES 46 : Les résultats des combats en direct",
     "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KQ2VJcGFVVEl2VHZQa1NlaUExX2JGREo0ZVN0UmhSV1RCU2pkY1dfU2V4bkNveW41aHM0YzRkQjZvM1BhWWU5aWtvbmhGWVlrMy1uTDlzNERNQ0xvSlJwanBLRHk5aVlfSDRyME1oMU9LM3ZYc3FsMHNJeUs?oc=5",
     "d": 1797015159000,
@@ -536,22 +728,6 @@
     "lg": "fr"
   },
   {
-    "t": "UFC 335 : choc 100 % brésilien pour la ceinture BMF et retour explosif d’Alex Pereira, comment suivre la soirée",
-    "l": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRXpYTDRLdlJmdU1lTnNHaTNfbEZDeXRMakhnLWlaVDJETkw4Skt5UWdrM0lTRk1nWXdTTUFyaWNUbW5nSC1QeDB4U29TdThsOGtsV1hPTUtvQUlKdWxZWFNHT2xXRVZxbVpHbF96MjF3N0xVVGZDLTRqZU0zVTZGTDM4V0xGWk01WE9tUjNhb19GVi0zUlBPS2x2VnduSVFuUHVoTGM5WER6ZDFkbzVKak9rVU5oNXp5U3V5MWRsMGpQcHVUWmd5WnhaWHFPVndmZTZma09CMGVRVm9h?oc=5",
-    "d": 1797004920000,
-    "s": "20 Minutes",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "MMA : PFL Bellator",
-    "l": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRDZxRnE2VUktMVlEaWNNb1NCRFFCaWttcXFYS0VuRTFzQ1UzSmFwajRvT3hHeGRBSXQ4VWE1VXNtWFhGSUsyUmtnSXdxSWlMVmYwYk9pVzF1LVMwOG9Kb2xEWkpkak1fd0ZIT1pzcUNzRjRtM2wtLWJWdUNTTHFjQWJOd1VIUFQ4blVLSQ?oc=5",
-    "d": 1797004440000,
-    "s": "CANAL+",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
     "t": "MMA à Bangkok : seul Baatarkhuu peut décrocher la ceinture face à Tang Kai",
     "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTXFYVWhueGlVUE8ydzd6d0tTd0JEUk84M0JfaVcwNTR4ZHAwWUlVeXd0S1VKa3FwRlBuMDJsdWNGZTFPM0hPQUFseDFaNlgyd2VUSldEUHdEZnRtR0xSNGRmVVg3dVNkbUI4T1JVendwR3Nzb2dvWjg3aE5sTGlOWS1hQW9tTDJGekFGV0U1Ry1qZkd4a3YxZ0RySkVMcHdibWw0Zzc1clFaY3pTVlB6WDRrcnRuU1JmeXVNaWZ1ZW5KMHVTaXpvQ0k2QQ?oc=5",
     "d": 1797001891000,
@@ -573,22 +749,6 @@
     "d": 1797001273000,
     "s": "La Provence",
     "sp": "boxe",
-    "lg": "fr"
-  },
-  {
-    "t": "MMA : UFC à la tv",
-    "l": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PMXY3ZzV2T0FBTW1TWXdVTE5RSEg0QVA0RklUSUppMWl4VFdQV0wtOU9wc1Y4MUt3dVAxcHowZHhwbHhJUVNEUnExdmdVWnFwOVA3NTFCaUxpbEF2eUxnbVNQd3g5WnVEUC1GaW41clZpNGZMY2pMVWczQjZXVlE?oc=5",
-    "d": 1796997795000,
-    "s": "Linternaute.com",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Dana White désigne le prochain adversaire d’Alex Pereira après Sergei Pavlovich",
-    "l": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTThzRVJaTDZEbDdsY2FZZF9CUG1Zem1YVFFUMldQTVZ4S3A3SS1RdUVoY3I1TzNOQmhJZi0tZlBSa19LZk5KMDVyV0lFMWFWbXRaZUxqYkxEeWpfb3g2bUY4LVRIcW1ONXlpR3VnMUdQaDluU2ItT1FRWm5JbThKTXhyYTJLVHpEdUlVbU1FRXRPNHdPZy1Bb1ZYZVV4aGRCVW1FOUlsYUdMUWJqUVE?oc=5",
-    "d": 1796997732000,
-    "s": "La Sueur",
-    "sp": "mma",
     "lg": "fr"
   },
   {
@@ -632,14 +792,6 @@
     "lg": "fr"
   },
   {
-    "t": "Charles Oliveira - Diego Lopes : à quelle heure et sur quelle chaîne voir l’UFC 335 ?",
-    "l": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWm45VGcyYy1CNktLSFlPMGRCS09zeElDa1pXSEFEblNxeGZ0Z3NnZVBOU01wNURzLU5BTTR4dGRHUU1WM3RpVVhzamFKMkd1UmJIdk1Cem9VRWZrcVBtWG1EejlhazZNalZzQTMyazl2aUtobnI2S2pkRFVKMGE5aTVBOE5EWm0wMDhTcUFxMUJSTW1XMGx4X1FrZzRPV2NSbF82bHZRTmpWemVqeDFBYWZUYlRFQmJaWTVGS3RlMGk5NEU5cl9MMnJLNVItUGxfX01KQ2x3U2o3YkFGME9FZWRMc0ItLTlTSGZ0cS1RZDBHMUxCcTR4RmZ0aTFmSnVGd0J5aw?oc=5",
-    "d": 1796984700000,
-    "s": "Le Parisien",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
     "t": "Oliveira vs. Lopes, le Brésil à l'honneur | MMA - UFC 335",
     "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVUhPNl9OellVSlJrU0RITXowSFY2NTdIZmF6NVd1eXpUbDdudFlPYUxkX1UyVGh4UVN6c29FQWEwbFotaTRqaWE2M19La05rLV9ySzNiZkFNUVNlSU1Jb3JYY1R1R2c3dHpOQVdYUzM5Vlh0NkI5Xy1YSDRIVDhBc0ZzTVdDZ0RkeEpYQ05NdlVjX28?oc=5",
     "d": 1796983565000,
@@ -652,22 +804,6 @@
     "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSEE5VVBLMWtZQlFDQWpVYWQyQ1c5U3BPSjlLZDFjMjJwUnNrclVXbm5fQk1ROGpvbS14S3VfMU9fRXBJYlNZbDJjRkxnb2c1MGhjNlZfMVhkZGI3VGozdHFHSGRXbU01bE9iLTQ2c3luc3VieVloZFhKYm1mOG1aX280a2h1QnZHLS1odnJOa2RaYVdXTGc?oc=5",
     "d": 1796981903000,
     "s": "jds.fr",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Affaire des paris truqués à l’UFC – 200 000$ pour perdre, 420 000$ de gains !",
-    "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaFFid1lYNldCeFowbnVfVi1WMDZaVGR3ZW9GZG1xSXh6X1NvbENpZF8wZmx4eENadXNnTFJsSUZVVExDRHVxeWJVVVEzUXhjeHZ3RUtiazZMRFYyX1pzeVBjZ0VIa2k5Y1ZwTjI1NC1MTG8zS2xLdFBmYWxmQWpGLXgtVi1sNm16enQzWC1fZUN5RVJKWU9BczFfZm5NR3ZPaWc?oc=5",
-    "d": 1796981895000,
-    "s": "La Sueur",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Justin Gaethje : un prétendant surprise rêve de l’affronter",
-    "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcTI3blhMWGQtb0JDYWFjTDRNOUFqeThXb3Axb1c2Ql8ta21CVWdTNnVyRWNCRUNfcUhQUmw1Q1BON1Q1WjdSMUZhT3BVLXhIdTlDc01RaEF3STVFWEQ5YU9yRHdZelVxclFmQ0QtODU5bXMyeE1pdUI5S3RoZkZmcE83c21wT2FzeXVXQnhUOFU?oc=5",
-    "d": 1796981595000,
-    "s": "La Sueur",
     "sp": "mma",
     "lg": "fr"
   },
@@ -700,6 +836,14 @@
     "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaWF4WnFzeEhrUXBJMmcwdkFramotVnNwSGxIS1l1TVVRMmtmMmpBNFpiWGY2Y0pKanBmcXRNNk1NQ2VvN1pDdXQxeDZ2VkNJNERIbjJXLXBHVHRBeDh5OWpXOTNGQjY5bUVVaVFOZmtoNmF2b1E4TmZjTXFsemZURjVEWVdBQWZCSXlEVERhdDBZMTFGNjVBUWdB?oc=5",
     "d": 1796976000000,
     "s": "Programme TV Ouest-France",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
+    "t": "ARES 46 avec Alexis Nicolas, Jean Magny et Bogdan Ozdoev",
+    "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWmQtV0Ntb1QtOGtTN0dwN1ZVZFhXWERid3l2RnV6SHBXN2pwV19mZlBvdGlHNVRuVmYwZ3RNb0FVZVVIWlNrM1E2U0syUnlqdmJfM0xmVEVqOTJPbnd1cFFhVmVlMGlvLUZLUTRrS3JxUlJiWjN6dXVxMGxhSFI3bVNLUjFaYm1Gb2ppLUJ6aG5zNUEyLWZodTgzM3BTM0E?oc=5",
+    "d": 1796976000000,
+    "s": "Boxemag",
     "sp": "mma",
     "lg": "fr"
   },
@@ -768,6 +912,14 @@
     "lg": "fr"
   },
   {
+    "t": "MMA. Bakhouche-Chareuf tête d'affiche de l'ARES 46 à Paris ce vendredi... avant de disputer la ceinture à Baki ?",
+    "l": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVzJSbGE4VndUVXdraU1xQmFGc0xpRGVsSldFZmw5ZnF0SngzX3FkWXF4UndQb0xmYlB6ZlRDQ0d5UmI5U3ByX3VIVy1pSWdIUWs4NmlEb2xJUHFEaFRYVjFUWE91bVA2M041aU5RVVlROTE1amFsSFlibnNXekNCaEFaOHhMNl9lUXhGc3hTbHRDcEdDTDRCZ25CRHhoTmRNV1g1V2hjQXlON3dLUTRlQW1xLXNlbXVtRXJmLThoNFN0azF3OU11bHNIWjNlODJSeEFkQg?oc=5",
+    "d": 1796918400000,
+    "s": "Les Dernières Nouvelles d'Alsace",
+    "sp": "mma",
+    "lg": "fr"
+  },
+  {
     "t": "MMA : Jade Jorand vise sa première ceinture avant d’atteindre l’UFC",
     "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTUhzYzFqcFpyUmdlZmlIbTZKY21jNlJ0MFdEdDlyOUVzSERXYTNrc3lCYnljb2c5M0s2UW1YTnF1VmRKWVlYU1dlS3Q3aUF2eUIwWktKUjRxN05TLWpOVXpFbGRtZVZZbTNNOWRKWHVRQmpMS243YlZwU1R3YzFkUmQxMUZrQVZXdXVZNlljbF9mX2NfNkRDQXIydy0wT0JVUmpLdkZoOEtsNC02cDc4?oc=5",
     "d": 1796914332000,
@@ -800,22 +952,6 @@
     "lg": "fr"
   },
   {
-    "t": "L'émotion de Charles Oliveira à l'évocation du décès d'Allan Nascimento | MMA - UFC",
-    "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZkkxRzRHaHlHUXRIRDU2d2hvNUdYWk9pNjQtbU5rMGZwNVZZZkx4X3BhWC15MHQ3QlcwbHVaMzlYbzNoejhvMWFZVnFudEZ1ZnRsNEw5V19uMW9Yb2x0MVRjcW1nSE9SUjBKQ3VUWnFPQVVXNWc3eFBQSjk4SHVIMHAtbWcyaWRFWnlQaXJxNG84X2g1WnRjMHhzRzVVVlZ4dkFMVVRFNWRCLUpBcnJldVhQNHdMMlk4?oc=5",
-    "d": 1796902178000,
-    "s": "L'Équipe",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "MMA : PFL, à la tv",
-    "l": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZDhFc1dfWFJlSXVEX0pXWThqR2c4VGw0TTUxSjJjaWdrZF8xTndKZHhFNkU5N2wxT0hwb2p2Mm1XQU1zOUh4U2VDcEloa29QMDRreGhSdzBoQ1AxYXk3cUZzTmlEYlJ0MzhRNnRVQV9UVmQ1UFBwb2UyU3IyRFJIUi1JUll1ZDVxbEFWS0ctZ2U0ck1kMFVyZEctbk5EaXVCbkJJQWFsZHNiZ25UZTlFTXlLLTViajVxSVk5X0Y0X2p2dFlLTHllbHItVEtYSjVLbTBUeWRENHFFUVRiMTRn?oc=5",
-    "d": 1796902000000,
-    "s": "Linternaute.com",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
     "t": "ARES 46 - Alexis Nicolas vs Bilal Bakhouche-Chareuf : À quelle heure et sur quelle chaîne suivre l'événement ?",
     "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRmQ3X2tCb1B4ZVJPelhzSzc2dE9LUWxoLTh6SFVWazJHUTJGWGZIeWExTXFaOU5ma3Nabm5Da2lOV2ZELTE0T0Rfc2MxeDZvajBUbERSMkJqMDlkRmxkc2Z2a1ptZ0t2ZnRtUE9tYVhWdmZpRXhERlFTY3ZUQ2ptT3BIMkJCVEdvUFZZcm5XVEZqMTZVemxDa29IcThBVy1wUFJQUGhOdkVWRlIxTGlxUXFMNVp5YmwzcDl6NlBOVFloV1I1dXZqS2ZjcUMxWFk?oc=5",
     "d": 1796901256000,
@@ -832,34 +968,10 @@
     "lg": "fr"
   },
   {
-    "t": "\"Manquer de respect au président des États-Unis est insensé\": Dana White a présenté ses excuses à Barack Obama après les propos d'Hokit sur sa femme",
-    "l": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQZjdYcnp6bmREYmViZGFKTzdOSTIwN2QxUEs0VXJxZEJtRENwSVQ3dWtlS3lwUm1hS3pOakR4TmxtbW40X0NXaUJFbkM0MmVDSnNKWVN5SVFyV1Vsd002dk5wOE92TzhVc2ViblZzaUtYMEcyZ3FqQWhSQ0dyZUpxLTk5UUpqUkN4NVdpemJXaWprUG4wZnRmRGllVGVYTnFxRjl3OGdFbGRicFo0STJYZkNKZ3VhUVAzTG50MXhWR2I3dUgxeS03c1VYVWExRDBBWmdMbmVEdzJna1d3Z3lsRmtqLWpUaUxaSnlsR0xlanp4RWpKd0xBSTRxbG5lT19jZFdtWktvZ0xhUHRqSm1NRkZxcmJucmZIbF9SNVVJN25yYTh3eGtSOWtPLUUwSktHTFhqS2N3Y0JLeTFrVi1v?oc=5",
-    "d": 1796897000000,
-    "s": "RMC Sport",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
     "t": "Dana White révèle avoir dû appeler Barack Obama pour s'excuser après les propos injurieux de Josh Hokit sur sa femme, Michelle",
     "l": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTXFQaERyTGdBaVlvVE9UR0wta0ZsekUxbmhqTUJmREhLUnB3OXVhRTFZVlhoa3dyY2xSdXpOMGZCV25MeldINUlNakRPOUdlbDRnYlY4U3ZDZkdZNEdDT25ZZk1TSzZhLVBVSEVkN3ZoLVJEdkVBQmVxU1g1b050VVJsai1sa1FvQXY1ZzYxNy1LUkhLVzJjUVV3WVRSM3hJZzVjZTgzVnNUYTVXUm44YUQ0aUs3SF83ZldpZzFsQ2FvV1NwWXcwQWR6VWJ1MjRpWGdpanRZSUhocmhKc2hTbjJpVUpYb1hvbC16UkwzMGJ1QmxfbjJSbnVsZm0wODhG?oc=5",
     "d": 1796892098000,
     "s": "L'Équipe",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "\"C'est écrit\": Alex Pereira est certain d'obtenir un combat pour le titre en cas de victoire à l'UFC 335",
-    "l": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMjBUSlFjZGUxY0ZCeGJ4MWRJeUp1M09QX05FYlFPaE1ORjFJZVpuMEliLWxJcTlya2RWd3FsaW5Zc00zbTZCaGRERzBCdks5YWFUQ3ZJZ0ZILWotUWF3czBVeXlzM3AwTm5sOTZaMFhwVU5DcFVHdzZlT2d2RTNaQUZINHhkXzF5VzdNTlA0MUZaNmdoYWlrNndtbjlZakx0Y2otUGJ2ZklxeEp3MVBCV2R3dUFPS0NVZGoxeGZqVzV2M282cDY5WGtYbkZHTWtH?oc=5",
-    "d": 1796887661000,
-    "s": "Boxemag",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "MMA. Bakhouche-Chareuf tête d'affiche de l'ARES 46 à Paris ce vendredi... avant de disputer la ceinture à Baki ?",
-    "l": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVzJSbGE4VndUVXdraU1xQmFGc0xpRGVsSldFZmw5ZnF0SngzX3FkWXF4UndQb0xmYlB6ZlRDQ0d5UmI5U3ByX3VIVy1pSWdIUWs4NmlEb2xJUHFEaFRYVjFUWE91bVA2M041aU5RVVlROTE1amFsSFlibnNXekNCaEFaOHhMNl9lUXhGc3hTbHRDcEdDTDRCZ25CRHhoTmRNV1g1V2hjQXlON3dLUTRlQW1xLXNlbXVtRXJmLThoNFN0azF3OU11bHNIWjNlODJSeEFkQg?oc=5",
-    "d": 1796875363000,
-    "s": "Les Dernières Nouvelles d'Alsace",
     "sp": "mma",
     "lg": "fr"
   },
@@ -904,26 +1016,10 @@
     "lg": "fr"
   },
   {
-    "t": "Alex Pereira dévoile son objectif ultime à l’UFC",
-    "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMmRrQ3RfQlNpWGNMbFJzV1JlREVYU2VHeUZJS0RVYmRqRno5MjdMd291VGtHX0l5LWFfR2Y1MlVDR0gzaVlJbGZUMFNDYjVWSy1tRE43LTJIdC1WOHpoODBrbFhTN3VWTmJDaVZtXzFwR2xvNmZCS085RHlaN0czd2ZfOGk?oc=5",
-    "d": 1796820305000,
-    "s": "La Sueur",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Combattants français à l’UFC : classements, derniers résultats et prochains combats",
-    "l": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSF92ZjJ2SmU5dUFQdk1YcUloaDZ6ZU1feEw5eU1VeHF2ZU1xNDlKNDRjTkFfVVJEUWR5Y0M2VjBfM0doMmJVel94eWpPVU4tMk9VdEx2LXFxeWZoX3RMYTExdFVhT1B3bTdJR2ZLMUxlV244ejNBcFhJbXQ1YlEtVm52d2RWc2htdmNoT1B5bFhXQkNhSUNWWnE0dnI0YmhCOFY2aWhWbE5DR0dZ?oc=5",
-    "d": 1796814524000,
-    "s": "Dicodusport",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Tom Aspinall désigné comme adversaire de rêve en kickboxing par le champion du monde des poids lourds du GLORY",
-    "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR2pabVplNkFPZ2pZNE5MZks3VTNsZUtJbWRKdHVSQXB2TlJMZk9RTmZSWmU2WnZLQlpCVC1PXzhfakFYbHJBcGRVbWxDdU1MREljS2k5ZDRPZnllZVNLeUFMVDBSOFpjZHAzNEN3MlRhdFFYVWVVSU05MUxjeXkzUXRDNmo4X3pfbWR6Tzd3eWJiUzZBQ3lZMkZQUHd4aEhKWDJvMDFiNElONWFXbXBHbTdldWF0Q2taY0czN1oxZ3lXdw?oc=5",
-    "d": 1796809946000,
-    "s": "DAZN",
+    "t": "ARES 46 à Paris : Jade Jorand vise la ceinture face à Noelle Grandjean",
+    "l": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUzlPbzJ2VmFCMFFQNEl3RGxOc3dSLTRzdHRjU0VJd3VOLWQ0UGlpY3kxb2VYSTdYY0V6TGQ3MUc1T3huWFp1V0dBeFg3d3lwVjhydWNROWhJWFp3VVhWOU9XWUFBZ3pMamVuOUlIZnJLa3haSE4xREV3aFdLbkpyaHpINURwa241TFh1VFdvamdMWmJkQVdjMnRYVFI5eEpCZDV0OVVYdWkyM0ZkeDVDMmE3clJXbW1mMjgxMkg1QnBJTG5EVWc?oc=5",
+    "d": 1796828599000,
+    "s": "Sortir à Paris",
     "sp": "mma",
     "lg": "fr"
   },
@@ -968,22 +1064,6 @@
     "lg": "fr"
   },
   {
-    "t": "Entretien avec le combattant normand Davy Gallon, après sa victoire à l’Hexagone MMA",
-    "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUlQyREczUVpoRFE0ekJ5TWpERkFnOHQtd1ZLNXpkWmlqNHVoTTJ0NlplV1RwUzdCTVlvNXB1NGpHZGt3Q2xGYkR5bUxDc0Y1UHk1UTRZNmNYcUluLUlRZ2o5SlJDNVgtOHlDaXA5SGdTOHVpQ21ZdXBvYjM1Nm1oZ1hYU3VOU3AwalBCalJ3OUZpaXlPaGQ5NW04UE9od2NLYUx4LVVuOTBGeFFBMWpF?oc=5",
-    "d": 1796514900000,
-    "s": "SWEET FM",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "UFC Fight Night 295 : Israel Adesanya vs Roman Kopylov, un combat SURPRENANT ! (Résumé)",
-    "l": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYlJQVjZqSVNhNndyc1RlaWlFWFN3MTl1ZFJIYjVodUxEWF9UZzFROVJSSTRJcllhN3ptcUpMXzZQRVZkc1J0eWhlcy04NDlpWHJCU3o2N3c1dVVtMzAwZ0VUZG9ndUI1STg4V3VqbHZuSEFmenF2WmpObnJJaXRZb1puNGE1NFpzM0FqX2NGQ0dZYlNpMFQtSlpUTFlSakpCcl9Pdm9zOUkyWVpnYU16WlBqSXFSWjVTdWRVUm8zNXotZ0VERVFaZGRadDBoR3BpaDc0RU1uUTB5elpURDhGQ1pNT0NGTkU5Njg4YlZGMTI?oc=5",
-    "d": 1796510766000,
-    "s": "RMC Sport",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
     "t": "Boxe. Le Guyanais Leonardo Mosquea remporte la ceinture WBA Gold « Les champions du monde, soyez prêts, parce que en 2027, on va tout prendre - Outre-mer La 1ère",
     "l": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPUzRmYW9LdEdVMWRLeUNkMUIxem15V08zZy00OU5xdVBuLUFkRUJIMDdkVEdySlFoM3B1OTJ1cjRfV0lHbXJCMzJYb0NCaFMzN0Y2dlhRU0szTjhQMDFXYjBsckZqV1lkYWpiY0ZUMUZyMVNaa1lRRjlLdHpMZEFHUDlHWHd3UFJYbDBZM2ZFSW5zdkRMYmRzU0h1dEZPU1JFSTBiQU5JUFEzMkc0X3BhazVyTnBxdGQxMnpwNzBJaHotNk14TXgtYUZ4T3F1b3RIV0VaR0E4NlBFYmJxd1JVVVFMbXY3dzZvMFNKTnF6b2xMZ2prQWxLTFFEMHd4Z29IMUFRa0cwRWxZNUQwUFE?oc=5",
     "d": 1796508206000,
@@ -1008,17 +1088,17 @@
     "lg": "fr"
   },
   {
-    "t": "MMA : envoyé au tapis, passé tout près de la soumission… Matthieu Letho-Duclos décroche sa deuxième victoire à l’UFC en Arabie saoudite",
-    "l": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOcnpWMV9ldUdKaUk1Qkh4WmJOS2JxbnoycjhYdHpMYm9pU2JqdENjNk9ZQmdxb1lJRVVxQmwwT3JEdHByOTh5MGlnUHQta2ZhQktXajBqd1VGQnlna2hlRUhkWE1WWVZUQUR0Y2lIcUVCUnBYNnNNTmNBUUlwUFZaa1FPOVh2dVl3NmkzODJPR1ItTjhmZ0JJemZKQ0cwU0xrUU1hWTRMX05ZZnc3amN0UU5sV2hSOHZVaVJTelJLMjR1ZFFqRUxqZHRjVmQ4WTF1RzNpRWY5LUc0anI1QUNWSDhlZFkzR29fOHZTZ2FyTWJFeUJwcXUwNDFNRTFXOU5hYnliUWxtLXZyR2RwLUkwbGE5Y2w0eUU?oc=5",
-    "d": 1796492163000,
-    "s": "Le Figaro",
+    "t": "UFC Fight Night : diffusion TV, carte, horaires… Tout savoir sur l’événement de MMA avec les combats d’Israel Adesanya et Ian Garry",
+    "l": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQenhRWmk4NEpsalM1U2FQR1J4czRUTENhSVBuY1Zoc25kMGFjTVViTlphamdjUmg1bGZaQkxZYWo4eklQUWFBZngwQjR0MDhBMkdqel9zUVlKQjVLaGlEdlBOLXhZYWYtMVM5NGdDWENyNlJ0YTJabjZ6ajhmUGJPbXpDSVdGR2gyWnN4VFJsa190bVpLZ0dST0xpeDVkLW5nbEVzajg1YUpkR1d6bWFrZjBhdXQ5dHdCVGhPejVlOUE0dkVjSUk1UE5wUmhNYk9zTkNWSUY1YnFxVnZpQmRuYzJ0aHp2UmJMQkN1eE82QVM3dkpiTGJPdEpndmJEOENCbVRhWFI1WmI2YXZDMWRFMnNpVHBnZ3dqZ0JzWnFJSjZNSS1jSnc?oc=5",
+    "d": 1796457600000,
+    "s": "RMC Sport",
     "sp": "mma",
     "lg": "fr"
   },
   {
-    "t": "UFC Fight Night : diffusion TV, carte, horaires… Tout savoir sur l’événement de MMA avec les combats d’Israel Adesanya et Ian Garry",
-    "l": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQenhRWmk4NEpsalM1U2FQR1J4czRUTENhSVBuY1Zoc25kMGFjTVViTlphamdjUmg1bGZaQkxZYWo4eklQUWFBZngwQjR0MDhBMkdqel9zUVlKQjVLaGlEdlBOLXhZYWYtMVM5NGdDWENyNlJ0YTJabjZ6ajhmUGJPbXpDSVdGR2gyWnN4VFJsa190bVpLZ0dST0xpeDVkLW5nbEVzajg1YUpkR1d6bWFrZjBhdXQ5dHdCVGhPejVlOUE0dkVjSUk1UE5wUmhNYk9zTkNWSUY1YnFxVnZpQmRuYzJ0aHp2UmJMQkN1eE82QVM3dkpiTGJPdEpndmJEOENCbVRhWFI1WmI2YXZDMWRFMnNpVHBnZ3dqZ0JzWnFJSjZNSS1jSnc?oc=5",
-    "d": 1796470200000,
+    "t": "UFC Fight Night 295 : Israel Adesanya vs Roman Kopylov, un combat SURPRENANT ! (Résumé)",
+    "l": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYlJQVjZqSVNhNndyc1RlaWlFWFN3MTl1ZFJIYjVodUxEWF9UZzFROVJSSTRJcllhN3ptcUpMXzZQRVZkc1J0eWhlcy04NDlpWHJCU3o2N3c1dVVtMzAwZ0VUZG9ndUI1STg4V3VqbHZuSEFmenF2WmpObnJJaXRZb1puNGE1NFpzM0FqX2NGQ0dZYlNpMFQtSlpUTFlSakpCcl9Pdm9zOUkyWVpnYU16WlBqSXFSWjVTdWRVUm8zNXotZ0VERVFaZGRadDBoR3BpaDc0RU1uUTB5elpURDhGQ1pNT0NGTkU5Njg4YlZGMTI?oc=5",
+    "d": 1796457600000,
     "s": "RMC Sport",
     "sp": "mma",
     "lg": "fr"
@@ -1080,14 +1160,6 @@
     "lg": "fr"
   },
   {
-    "t": "Hexagone MMA au Zénith de Rouen 2027 | billetterie",
-    "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SOUNtLVFqM3owaU1EQWdXTTVSaUMtQy01eUpTNXo1ZGtRdDVPRVg5bzNqSjNkeVRjVW5pWGZJSEswT2ZNSl9XV1pORG9EOXREb3lULV9LSXFSYk56Sm5NU1hKeVk?oc=5",
-    "d": 1796113211000,
-    "s": "jds.fr",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
     "t": "Guilers : Morgan Dubreuil, du club de MMA Ronin Kaizen, s’est imposé à l’événement Hexagone MMA, à Rennes",
     "l": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPXzJIRzhTUTdkc0I2eWI1ZDVwbmc1XzIzWTgxVjdCbkNtNWtrU2FoM25weTdLaVZYcXBwMWtTZXJXZWNfSTB6SC01a0V6Ymt5d01kMG9xYVNDWS1NTFBGVDA2ZDd6MGFVUVpGREt5Z1lRc0FPWHFQTF9jeHZsM1o0MGFtWG9DZ1otVzZweGhTWlNyY0t5bDNfcjBGNk9JY0dhSks3bGRSRm1EZUJ5OGJiQmpEcHN2d1dCd3B4b2xtQm1uZ19lVHhFMy1kMjVVN0JobUFaSFFJVUxjblpiekxEazFDQmlIanpEX2doVlpoMXBvb0Rl?oc=5",
     "d": 1796112000000,
@@ -1098,17 +1170,9 @@
   {
     "t": "Boxe : décès à 77 ans de l'ancien champion du monde vénézuélien Betulio Gonzalez",
     "l": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWUlGZ1pFWFNuaHZBUE8xNzFMb2VhRUt1a2o0WmlIeDIzM3FlWG1NaXRlZG00LVVrLXl0R3M1UUdJbU85eGxiY2NlS1RFNmc4eXpOaVZvNi1wTGc3c2hsWDN1bGR6aGE5OWFDTWpYN1VLWkpoXzhnQmNueHBSSEJiay1WUU9MSkpIb2t3NHN3LWRfYmc0NGdDUFduS0FRSnhETFkxd3pEZmllVFpGUlJsZ1BVQjloMGFfSU1VMms5NWc?oc=5",
-    "d": 1796034044000,
+    "d": 1796025600000,
     "s": "Le Figaro",
     "sp": "boxe",
-    "lg": "fr"
-  },
-  {
-    "t": "UFC, MMA : dernière chance pour profiter de l’offre RMC Sport à moitié prix avant ce soir",
-    "l": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOE5CZkZ3cWYxOFJMaFJKYjVQMEtnb2FGUXdpNVF1SEhSMnJGOHczcjRCUUtJV2FJMnhWZkNYVmlDOENBUm5tLXRfLXRqWTdxS2psTHdqdndUSUE4NmNpY0ZQcTk1cEg1dlhuX244UE50LVNmcmtvejNOZ0ZVanNZVjd2SGtDYWIxcmJUci1lZUR3R3NVWWtzOFhLRkRiM0g2X2ZlZmlIYnNSMUF2bE1LZUZOQUMtTWFkM0ZmSnY3U3J1MUNKQnpRblNXazNGSUtoaEw1aFVHUlJ1ZjJXcV9LbVUxcllabzhWaEE?oc=5",
-    "d": 1796025600000,
-    "s": "La Tribune",
-    "sp": "mma",
     "lg": "fr"
   },
   {
@@ -1132,70 +1196,6 @@
     "l": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRzdlall2ODFtTDgxUFVSU29LTGhNQmFpUUJyZlFobG9nREZiT0E4Zm1zWTNCbUQ4TXBtWVlDeDh3djZ3UGt6TFU2dEdZM3BPc3VSY1UzRWtwczhvanBXNFFFZnZIdlJnaVI0YXh0ME1TSGt0bGVlRDE0dXRlSEY3eUpTS0FvZGpkQkNuR0NPdmw3N0pSQXBnYVhPVjdLMmt0V3dKS095WmF4LUQ2blNLRQ?oc=5",
     "d": 1795862085000,
     "s": "Sport.fr",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Hexagone MMA : Davy Gallon vs Theo Ulrich, les 100.000 euros au bout du suspense",
-    "l": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVWJHcHBzVmRyS1p3SndFQVRHRnR2bVNQb1VsOHk5WGlZSUIxalEtWkhZUFNsWGpydG9wdzJ6MWtCWERmNWVWejQwZ0paMlNmSkhtV3dHbF9MQ2hrUFY1UlJuY0F3a3N2Q3haa1RiWHlraEZQVlVwSUVscHN0dHl5aEthLW15aHZNc3ZtcjdrX3QzeFljcURQNHpWUkJYODU5cXB5ZTRCaTk1MFdoWHM2cjhGaFZmYjNLZnhrNnRBcklpOGlLOHU2cVBjZ2p4ZTdkUXNaQUk2azB1SGc0T2FtWGc4WnU4UHpvWnlKbDFDX3Q3cWFZNXJUdm53?oc=5",
-    "d": 1795852800000,
-    "s": "RMC Sport",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Hexagone MMA 49 : Les résultats des combats",
-    "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbTRsYzRDYnc3WG5NVnpQU3lsdDhPcGNQcE1USjVhRUhkUi1XUnRadWdNTXQtdEUyU3hUZ3BMdWNDaGZrSld6eVQ5eDJvUGlTbXJkeFhseHU5UjlrazE0SFV4Z1J4b3A4WmRQZW1vY3cxYmlqR1pObmVqOVJuTjlmSGdUNHl0SjA?oc=5",
-    "d": 1795852800000,
-    "s": "Dicodusport",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Hexagone MMA 49. À Cesson-Sévigné, Davy Gallon inflige sa première défaite à Théo Ulrich et empoche un chèque de 100 000 euros - Ouest-France",
-    "l": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNS3JBMzloVmpNS2UtRWoydzA5Tk5sdnY0TExBOUtSdG1BTVp6LVF0X3dRY0FZWjJiRFJXS1lLWkh4SGZtbjM3OUxlaFlQLTQtLU9Lb25GQTBoMnRKYldJNWxYQms0VTM2a0pUVHlKMFdGNHd4ZEltWEdVaEh5ZDY4VXFOb1JwdWhtMzN3ZTVZR0hjUW0tTXZQQTR2OFVOWW85V0dQMVVMYmRpRXg0WWR5QjhxSVBFNGJ3ZC1JNDZiRHVOWGlSMnRUbG52UXdGQWVRTXBDUy1zVXV2aW9LYmNGVlI1N0x5cXpFbVQwMU1jUzZFakE2U0M2MmcyTGNQQmZ4anZ4eU9tVjJZYUxReFllZUsyUUFURC13X3hSYUswdHQxeVVSRlE?oc=5",
-    "d": 1795852800000,
-    "s": "Ouest-France",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "MMA : le combattant de Fougères Hugo Prioul réussit ses débuts à l'Hexagone 49",
-    "l": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ1hCU2M0TnhnMUFYSlUtc09EQWdJZHNWWTFkSjk1bW1KU0gzbmYzUlpNMUpqTlVRYjMyNVh2bHJRT0JUa21PZFYzT2ZURzFPTU1ZSURjRzd0Z0kwcnFnb2R2N0tTMVRnajhqdWQwbTU5RTRFZ01Sb1dma1V6Wl9DSDFfc29ES2tXS0UxdUNjcEFZbVgyRUpkOVdxaG15Z0UwajVhREVDNkVzS25ITm1jcTZZWk9kSWdYMm5IN0U1MS1TeUlxQ1Fqag?oc=5",
-    "d": 1795852800000,
-    "s": "Actu.fr",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Résumé vidéo : Davy Gallon vs Théo Ulrich en finale du tournoi Hexagone MMA",
-    "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdzJVNDZHRFM0V1BUb0xyaHpqSEFDTUpEUmZwOXlOUXVfWFZ0OGpobDFJNFZpc21mYzVZdDFKVGlfbUZQanFMalh3M0dhSU80cXBDejVWNUYxaVMxMTk4eEZLUDR6ODNCTVhIRXZYYkk3Z1BJWkpsakU1QzU4YjFoTjNHc00xLTc0YU5GNDZSVTFJXzdxX3Nrd2xEYUxCclVFZG5Kc050ZFZKRHkxVW1v?oc=5",
-    "d": 1795852800000,
-    "s": "Boxemag",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "MMA : la ceinture des poids lourds d'Hexagone échappe encore à Anthony \"Big\" Morel - Outre-mer La 1ère",
-    "l": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQm9pdS1aelJSQWw0amNCdXlMakJmMHhkbGdub1ZjdDluTjJuWlRBU2VJcjhJS3Bia3ZKVnIxemxUZUgwcFBFa1FoaWVtRS1aMTlNZ2ZKTlJpU19uYlFNWTM4dXUtZ0dFaW9Dekdkal9WZUV2RFg2MmNaQ2N6cTRZUmlvVzEtYW1DYXhoTFRhSFEzMXhLMkhTcjlCSkFuOVQ4SGw4ckNzNkNBSk8tRUlvbnk5TDJ5bm9RWi1QWUZramJZSG5lVTNjNQ?oc=5",
-    "d": 1795852549000,
-    "s": "Outre-mer La 1ère",
-    "sp": "mma",
-    "lg": "fr"
-  },
-  {
-    "t": "Échec et K.-O. : le Toulousain Sabri M'Hamdi sacré champion du monde de chessboxing",
-    "l": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNR3lJMWxSYTV5MVRqNEIza2ozaktnTGlVeWNpRVNWalZBNjdJUGVrLVU1WlRuWGdPU25kdVFsY0s4bzFtOUtvZW1rUE1LWHhkYS1RYXlOUDVkd0VhREdRcTU3d0Uwb0huNGhrb1cyVHg2cjh0a3NqdDRJR3hjWUNFMEZEMmpFSUFxdnR4OFJ2RkdLWVVxLWRNZ1Y4VzFRbWFBNW5sLTY2V1dYT2tIV1diMDB3SXdYd2JxUzN2anh3YUVIdlR4N3lQLU5nbUxHQTl5UDhoSXZUTXM5YVN1TVlMbnFRYjRqOElxazQ1WDJQd2ZfT0dZWFE?oc=5",
-    "d": 1795842014000,
-    "s": "France 3 Régions",
-    "sp": "boxe",
-    "lg": "fr"
-  },
-  {
-    "t": "Davy Gallon domine Théo Ulrich et remporte les 100 000 euros : le résumé de l’Hexagone MMA 49",
-    "l": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUVBiMjRpTkFCX3hCUEJYTV9Ca0gtNkFPNEdFMm5aZ0hwS0JDUHFlRmd2SW8wYm5yLTNxSHZmZXJyNV9GT254TURHMXhRSzlDT1hvdnVjclQwMHJieURtWlk1MGs2ZGhPTTZkZDliYWNacUVXamdIdExUVy1zbEhmZ3FLU2hLcllfUl85N1BqSVZJWHZHa3JDR2kzUmhINU1yUkNVV093dF84NXc5T2FvRHpqTGY0WUh2YUtJ?oc=5",
-    "d": 1795820888000,
-    "s": "Dicodusport",
     "sp": "mma",
     "lg": "fr"
   }
