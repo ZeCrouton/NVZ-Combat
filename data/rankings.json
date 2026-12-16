@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:18Z",
+ "updated": "2026-12-16T01:50Z",
  "src": null,
  "media": [
   {
@@ -147,12 +147,12 @@
     },
     {
      "rank": 12,
-     "name": "Sumudaerji",
+     "name": "Steve Erceg",
      "sub": ""
     },
     {
      "rank": 12,
-     "name": "Steve Erceg",
+     "name": "Sumudaerji",
      "sub": ""
     },
     {
@@ -262,12 +262,12 @@
     },
     {
      "rank": 1,
-     "name": "Movsar Evloev",
+     "name": "Diego Lopes",
      "sub": ""
     },
     {
      "rank": 1,
-     "name": "Diego Lopes",
+     "name": "Movsar Evloev",
      "sub": ""
     },
     {
@@ -1144,13 +1144,13 @@
     },
     {
      "rank": 8,
-     "name": "Asu Almabayev",
-     "sub": ""
+     "name": "Brandon Moreno",
+     "sub": "▲ 1"
     },
     {
      "rank": 9,
-     "name": "Brandon Moreno",
-     "sub": ""
+     "name": "Asu Almabayev",
+     "sub": "▼ 1"
     },
     {
      "rank": 10,
@@ -1175,12 +1175,12 @@
     {
      "rank": 14,
      "name": "Jafel Filho",
-     "sub": "Nouveau"
+     "sub": ""
     },
     {
      "rank": 15,
      "name": "Rei Tsuruya",
-     "sub": "▼ 1"
+     "sub": ""
     }
    ]
   },
@@ -1265,7 +1265,7 @@
     {
      "rank": 15,
      "name": "Pavel Andrusca",
-     "sub": "Nouveau"
+     "sub": ""
     }
    ]
   },
@@ -1364,18 +1364,18 @@
     },
     {
      "rank": 1,
-     "name": "Ilia Topuria",
-     "sub": ""
+     "name": "Diego Lopes",
+     "sub": "Nouveau"
     },
     {
      "rank": 2,
-     "name": "Arman Tsarukyan",
-     "sub": ""
+     "name": "Ilia Topuria",
+     "sub": "▼ 1"
     },
     {
      "rank": 3,
-     "name": "Charles Oliveira",
-     "sub": ""
+     "name": "Arman Tsarukyan",
+     "sub": "▼ 1"
     },
     {
      "rank": 4,
@@ -1384,58 +1384,58 @@
     },
     {
      "rank": 5,
-     "name": "Paddy Pimblett",
-     "sub": ""
+     "name": "Charles Oliveira",
+     "sub": "▼ 2"
     },
     {
      "rank": 6,
-     "name": "Quillan Salkilld",
-     "sub": ""
+     "name": "Paddy Pimblett",
+     "sub": "▼ 1"
     },
     {
      "rank": 7,
-     "name": "Tom Nolan",
-     "sub": ""
+     "name": "Quillan Salkilld",
+     "sub": "▼ 1"
     },
     {
      "rank": 8,
-     "name": "Benoît Saint Denis",
-     "sub": ""
+     "name": "Tom Nolan",
+     "sub": "▼ 1"
     },
     {
      "rank": 9,
-     "name": "Mateusz Gamrot",
-     "sub": ""
+     "name": "Benoît Saint Denis",
+     "sub": "▼ 1"
     },
     {
      "rank": 10,
-     "name": "Mauricio Ruffy",
-     "sub": ""
+     "name": "Mateusz Gamrot",
+     "sub": "▼ 1"
     },
     {
      "rank": 11,
-     "name": "Grant Dawson",
-     "sub": ""
+     "name": "Mauricio Ruffy",
+     "sub": "▼ 1"
     },
     {
      "rank": 12,
-     "name": "Tofiq Musayev",
-     "sub": ""
+     "name": "Grant Dawson",
+     "sub": "▼ 1"
     },
     {
      "rank": 13,
-     "name": "Rafael Fiziev",
-     "sub": ""
+     "name": "Tofiq Musayev",
+     "sub": "▼ 1"
     },
     {
      "rank": 14,
-     "name": "Renato Moicano",
-     "sub": ""
+     "name": "Rafael Fiziev",
+     "sub": "▼ 1"
     },
     {
      "rank": 15,
-     "name": "Esteban Ribovics",
-     "sub": ""
+     "name": "Renato Moicano",
+     "sub": "▼ 1"
     }
    ]
   },
@@ -1515,12 +1515,12 @@
     {
      "rank": 14,
      "name": "Jacobe Smith",
-     "sub": "▲ 1"
+     "sub": ""
     },
     {
      "rank": 15,
      "name": "Yaroslav Amosov",
-     "sub": "▼ 1"
+     "sub": ""
     }
    ]
   },
@@ -1580,12 +1580,12 @@
     {
      "rank": 10,
      "name": "Roman Kopylov",
-     "sub": "▲ 4"
+     "sub": ""
     },
     {
      "rank": 11,
      "name": "Abus Magomedov",
-     "sub": "▼ 1"
+     "sub": ""
     },
     {
      "rank": 12,
@@ -1600,12 +1600,12 @@
     {
      "rank": 14,
      "name": "Israel Adesanya",
-     "sub": "▼ 3"
+     "sub": ""
     },
     {
      "rank": 15,
      "name": "Shara Magomedov",
-     "sub": "Nouveau"
+     "sub": ""
     }
    ]
   },
@@ -1709,13 +1709,13 @@
     },
     {
      "rank": 2,
-     "name": "Alexander Volkov",
-     "sub": ""
+     "name": "Alex Pereira",
+     "sub": "▲ 1"
     },
     {
      "rank": 3,
-     "name": "Alex Pereira",
-     "sub": ""
+     "name": "Alexander Volkov",
+     "sub": "▼ 1"
     },
     {
      "rank": 4,
@@ -1835,12 +1835,12 @@
     {
      "rank": 10,
      "name": "Mizuki",
-     "sub": "▲ 1"
+     "sub": ""
     },
     {
      "rank": 11,
      "name": "Yan Xiaonan",
-     "sub": "▼ 1"
+     "sub": ""
     },
     {
      "rank": 12,
@@ -1974,38 +1974,38 @@
     },
     {
      "rank": 4,
-     "name": "Julianna Peña",
-     "sub": ""
+     "name": "Michelle Montague",
+     "sub": "▲ 3"
     },
     {
      "rank": 5,
-     "name": "Bia Mesquita",
-     "sub": ""
+     "name": "Julianna Peña",
+     "sub": "▼ 1"
     },
     {
      "rank": 6,
-     "name": "Jacqueline Cavalcanti",
-     "sub": ""
+     "name": "Bia Mesquita",
+     "sub": "▼ 1"
     },
     {
      "rank": 7,
-     "name": "Michelle Montague",
-     "sub": ""
+     "name": "Yana Santos",
+     "sub": "▲ 1"
     },
     {
      "rank": 8,
-     "name": "Yana Santos",
-     "sub": ""
+     "name": "Chelsea Chandler",
+     "sub": "▲ 1"
     },
     {
      "rank": 9,
-     "name": "Chelsea Chandler",
-     "sub": ""
+     "name": "Karol Rosa",
+     "sub": "▲ 1"
     },
     {
      "rank": 10,
-     "name": "Karol Rosa",
-     "sub": ""
+     "name": "Jacqueline Cavalcanti",
+     "sub": "▼ 4"
     },
     {
      "rank": 11,
