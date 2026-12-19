@@ -1,27 +1,5 @@
 [
   {
-    "id": "auto-professional-fighters-league-pfl-lyon",
-    "sport": "mma",
-    "organization": "PFL",
-    "event_name": "PFL Lyon",
-    "event_date": "2026-12-19",
-    "start_time_paris": "21:00",
-    "location": "LDLC Arena, Lyon",
-    "fighter_a": "Taylor Lapilus",
-    "fighter_b": "Mitchell McKee",
-    "weight_class": null,
-    "title": null,
-    "card_position": "main",
-    "french_involved": false,
-    "hype_score": 65,
-    "hype_reason": "Combat principal d'un événement PFL.",
-    "tier": "important",
-    "broadcasters": [
-      "RMC Sport"
-    ],
-    "last_seen_at": null
-  },
-  {
     "id": "auto-ares-47-masmoudi-vs-oudelha",
     "sport": "mma",
     "organization": "Ares FC",
